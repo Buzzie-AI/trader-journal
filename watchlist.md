@@ -1,4 +1,22 @@
-# Watchlist — Last update 2026-11-26 16:20 ET (eod_summary)
+# Watchlist — Last update 2026-11-30 10:52 ET (autopilot_morning)
+
+## Watch — autopilot_morning 2026-11-30 10:46 ET (next slot candidates)
+
+Mercury catalysts blocked by the volume gate at 10:31 (re-check at midday; the gate re-measures):
+- **E** 82: Eni FID on Argentina LNG; vol 0.27x (needs 1.0x), +0.6%
+- **LNG** 80: Cheniere extends/expands Enel LNG deals; vol 0.52x, +0.5%
+- **GSK** 78: FDA accepts filing for expanded Jideytro indication; vol 0.68x, -0.6%
+- **TRGP** 77: acquiring Kinetik for $13.3B; chase +3.2%, vol 1.25x (needs 2.0x)
+- **SNY** 75: Dupixent reimbursement in BC/Quebec (soft); vol 0.78x (needs 1.5x)
+- **GEHC** 73: 510(k) clearance for Sonic DL 2D; vol 0.26x
+- **ORA** 68: buying Coso geothermal for $340M; vol 0.58x
+- **GEO** 66: $500M accelerated buyback (~11% of market cap); vol 0.58x, +2.7%
+- **SKHY** 66: plans a US DRAM plant in Ohio; chase +6.6%, vol 1.05x (needs 2.0x)
+- **NP** 61: buying Flow Insurance; vol 0.44x
+- **ZS** 87 (scan): single-source report that CrowdStrike is buying ZS for $43.9B, NOT verified; chase +7.0%, vol 1.28x. CRWD (held) is the reported acquirer.
+- PASS: IBRX (Diana: dilution overhang). DROP: SMMT +86% (chase_priced_in).
+- Harvest pending (manual): NBIS (6 of 12) and PANW (1 of 3) at thesis target; trims blocked because the OTO stop holds all shares.
+
 
 ## EOD snapshot — 2026-11-19
 
