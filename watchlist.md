@@ -2,7 +2,32 @@
 title: "Watchlist"
 ---
 
-# Watchlist — Last update 2026-11-30 12:53 ET (autopilot_midday)
+# Watchlist — Last update 2026-11-30 15:34 ET (autopilot_close)
+
+## Watch — autopilot_close 2026-11-30 15:20 ET (next-session candidates)
+
+- **FCNCA** 54: Diana BUY (entry 2237.60, stop 2150, target 2380), but Marcus FAILed it on `fractional_no_persistent_stop`. The budget left ~$1,268, which is less than one share, and Alpaca fractional stops are day-only. Tomorrow's first-trade allowance ($2,500) fits 1 whole share with an OTO gtc stop: re-gate at the morning slot (it was +2.8% non-chase, 1.39x). Pipeline journal/pipeline/2026-11-30-1522-FCNCA/
+- New Mercury catalysts, volume gate WATCH at 15:21: **NVDA** 73 (Israel AI buildout): 0.55x | **PLTR** 73 (European military contract, size n/a): 0.55x | **CMS** 73 ($10B grid roadmap): 0.37x | **DDOG** 56 (soft, AI product launch): 0.54x vs 1.5x
+- Acquirer/none-class (3.0x bar, unlikely): JD 62 (Ceconomy delisting offer) 0.71x, HSBC 66 (AU renewables bolt-on) 0.8x, AER 59 (managed-entity aircraft sale) 0.55x
+- Midday re-gates still WATCH: TRGP 77 (chase +3.3%, 1.52x vs 2.0x), E 82 0.39x, GEHC 72 0.4x, EMBJ 71 0.32x, MNDY 67 0.48x, GEO 66 (chase, 0.66x), SKHY 64 (chase +7.6%, 0.86x)
+- Dropped at scoring: PM (bearish, Kharkiv factory strike, not held), PKG (bearish Q4 miss, not held; dip-scan's). MRNA +5.8% no news; BNTX +4.75% on a founder/CEO transition (not a bullish catalyst).
+
+## Watch — stock_dip_scan 2026-11-30 15:13 ET
+
+- No new fast-track. 297 names swept (16 stale), 38 >= 3% (17 dips). New name: **MSTR** ~52 (dip, soft): -4.0% @ $78.35 on forced MSCI-deletion selling into today's close. Vol 1.28x. It is in a month-long slide ($141 -> $78), so history counts against it. A post-deletion bounce is worth a look at tomorrow's open.
+- Not re-alerted (moved < 2pp since their last alert): LULU -5.8% (1.14x), LVS -5.1% (1.34x; weaker Macau outlook, 2027 dividend +20%), DECK -4.5% (1.10x), EBAY -4.0% (1.46x; no company news), SHOP -3.3%. Below 1.0x of 20d vol: FISV 0.67x, DOCU 0.86x, CHTR 0.75x, HUBS 0.39x, GPN 0.34x. VFC, XPEV, PATH, PSNY and PARA are under the $10B cap floor.
+
+## Watch — stock_dip_scan 2026-11-30 14:12 ET
+
+- **DECK** 60.7 (dip, soft): -3.7% @ $83.83, no company news; sympathy with the Black Friday apparel weakness (NKE/LULU foot traffic). 30% below 52w high. History mixed (n=77 3-6% drops since 2020: 30d hit 53%, avg +1.7%). Pre-gate WATCH: vol 1.04x < 1.5x (soft non-chase). Re-gate at close if vol >= 1.5x. Pipeline journal/pipeline/2026-11-30-1412-DECK/
+- 20d gate ratios on the rest (none >= 1.5x): EBAY 1.41x (-3.8%), SHOP 1.26x (-3.1%), LVS 1.19x (-4.8%), LULU 1.12x (-4.9%), DOCU 0.79x, FISV 0.65x, DXCM 0.43x, HUBS 0.34x, GPN 0.32x. None moved > 2pp since the last alert, so none re-alerted.
+- Jumps (not dip-buy candidates): cybersecurity rally: PANW +11.6%, NET +11.4%, ZS +7.6%, OKTA +7.4%, CRWD +7.4%; also MU +8.6%, GOOGL +6.6%, SNOW +6.6%. Held PANW/CRWD are above target, but the OTO stops hold every share, so Harvest trims are still manual.
+
+## Watch — stock_dip_scan 2026-11-30 13:13 ET
+
+- **LULU** 60.9 (dip, soft): -4.0% @ $103.69 on Bloomberg "Black Friday losers on weaker foot traffic" + Chip Wilson activism/boycott headlines; Q3 results due early Dec. Pre-gate WATCH: vol 1.12x < 1.5x (soft non-chase). History weak (3-6% drops since 2020: 30d hit 49%, avg -0.5%). Re-gate at close if vol >= 1.5x. Pipeline journal/pipeline/2026-11-30-1313-LULU/
+- Below 60 / filtered: HUBS ~59 (-3.5%, single-firm downgrade; vol 0.37x of 20d avg), FISV ~58 (-3.9%, no news), DXCM ~56 (-3.0%, no news), GPN ~52, DOCU ~49 (earnings Dec 3). EBAY (-3.9%) and LVS (-4.6%) not re-alerted (< 2pp change since 12:13). VFC, XPEV, PATH, PSNY, PARA under the $10B cap floor.
+- Note: Friday was a half-day, so prevDailyBar volume is small and the quick dailyBar/prevDailyBar ratios read 2-4x today; the 20-day gate ratios are much lower.
 
 ## Watch — autopilot_midday 2026-11-30 12:48 ET (next slot candidates)
 
