@@ -1,8 +1,28 @@
 ---
 title: "Watchlist"
 ---
+# Watchlist — Last update 2026-11-30 16:20 ET (eod_summary)
 
-# Watchlist — Last update 2026-11-30 15:34 ET (autopilot_close)
+## EOD summary — 2026-11-30
+
+- **Account:** equity $30,974.98 vs $30,588.71 last close (**+1.26%**, +$386). Cash $5,381.52 (17.4%). Circuit breaker clear. 23 whole-share positions plus the 737CVR019 CVR.
+- **Trades executed (2, $2,456 of the $5,000 budget):**
+  - LNG: 6 @ 309.905. Buy `37797136-8ff2-4cad-8578-5df0dd0f4ad7` filled. OTO stop 293.50 `d12b1be6-8905-4215-b571-7f05678a7649` is live. Close 311.16 (+0.4%).
+  - YPF: 18 @ 33.149. Buy `e92d34ce-6b7d-4ea0-b474-c8587c224a51` filled. OTO stop 30.79 `a4cb8c5b-1ab0-4319-8e54-63fff766e5dd` is live. Close 33.11 (-0.1%).
+- **Blocked (1):** FCNCA (Diana BUY → Marcus FAIL `fractional_no_persistent_stop`). Re-gate it at tomorrow's morning slot. Harvest trims for NBIS and PANW are still blocked by the OTO stop legs and need an operator decision.
+- **Stops fired (1):** MDT, 7 shares @ 94.055 at 09:45 ET, order `89191071-7149-43c5-bbf2-59fd87df05d2` (entry 99.19, about -$36, -5.2%).
+- **Stop coverage:** 23/23 whole-share positions have live gtc stops. Nothing is within 2% of its stop. Closest are TU 10.58 vs 10.30 (2.7%), WMT 129.85 vs 125.31 (3.5%, breakeven), ADSK 241.58 vs 232.78 (3.6%) and MRK 142.16 vs 136.53 (4.0%).
+- **Movers in the book:** PANW +10.2% (404.06, past its 390 target), CRWD +8.2%, TEM +7.3% (stop ratcheted to 56.05 at 15:55), IESC +7.1%, NBIS +7.0% (past its 92 target). Down: ADSK -4.1%, WMT -2.5%, REGN -2.3%, BBIO -2.2%.
+- **Market movers at the close:** the top gainers and losers are all sub-$10B or warrant/micro-cap names (SLGL +254%, SMMT +92%, CADL -60%, CRIS -92%), so none are in the universe. Universe dips are listed in the dip_scan sections below (VRTX, QCOM, ADBE, LVS, LULU, EBAY). Jumps: the cybersecurity rally (PANW, NET, ZS, OKTA, CRWD), MU and GOOGL.
+- **Tomorrow:** VRTX ~63 (FDA delay dip) and FCNCA re-gate at the morning slot. The calendar is 20 days stale, so run /oracle.
+
+## Watch — stock_dip_scan 2026-11-30 16:13 ET (post-close; next-session candidates)
+
+- Market closed (next open 2026-12-01 09:30), so no fast-track; a queued order would fill at the open on stale prices. Final sweep: 298 names (16 stale), 43 >= 3% (19 dips).
+- **VRTX** ~63 (dip, hard): -3.1% @ $517.73 on an FDA review delay for its kidney drug (Canaccord: "incrementally negative"). Vol 1.31x 20d. Morning autopilot can pipeline it if the dip holds at the open.
+- **QCOM** (dip, catalyst none): -5.0% @ $170.73, vol 1.41x, after a +19.6% 5-day run. Looks like profit-taking (today's headlines are positive: $200M AI chip funding). It has no bearish catalyst, so the entry gate would block it. Watch only.
+- **ADBE** -3.6% @ $226.43 (1.61x): no clear catalyst, Q4 earnings Dec 9. **ROST** -3.3% (1.58x), **TJX** -3.4% (1.35x): no company news, Black Friday retail rotation (soft). **DXCM** -3.1% (1.08x): no news.
+- Not re-alerted (< 2pp change): LVS -5.8% (1.87x), EBAY -3.5% (2.50x), LULU -6.3%, DECK -4.1%, SHOP -3.6%. Under the $10B floor: VFC, XPEV, PATH, PSNY, PARA.
 
 ## Watch — autopilot_close 2026-11-30 15:20 ET (next-session candidates)
 
