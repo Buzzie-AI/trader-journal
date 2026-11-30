@@ -1,4 +1,29 @@
-# Watchlist — Last update 2026-11-30 10:52 ET (autopilot_morning)
+---
+title: "Watchlist"
+---
+
+# Watchlist — Last update 2026-11-30 12:53 ET (autopilot_midday)
+
+## Watch — autopilot_midday 2026-11-30 12:48 ET (next slot candidates)
+
+BOUGHT: **LNG** 6 @ 309.905 (stop 293.50, target 335) and **YPF** 18 @ 33.149 (stop 30.79, target 37). Combined energy exposure is about 8%; no more energy adds.
+Pipeline PASS: **KNTK** 82 (negative arb spread vs the TRGP deal value), **ASH** 78 (trades near the $74 Clariant/CD&R cash offer: merger arb), **GSK** 78 (healthcare concentration; a filing acceptance only).
+Mercury catalysts blocked by the volume gate at 12:32 (close slot re-measures):
+- **TRGP** 77: B0 PASS 1.43x but slot-capped (6th); same deal as KNTK. Re-gate at close.
+- **E** 82: vol 0.37x | **GEHC** 72: 0.32x | **ORA** 67: 0.56x | **GEO** 66: 0.71x, +2.7% | **NP** 60: 0.46x
+- **EMBJ** 71 (Philippine A-29 order): 0.33x | **MNDY** 67 ($500M buyback, ~12% of cap): 0.5x | **IDYA** 62 (NDA accepted): 0.31x
+- **SNY** 75 (soft): 0.76x vs 1.5x | **TSLA** 73 (soft, SpaceX merger talks): 1.11x vs 1.5x
+- **SKHY** 64: chase +8.3%, 1.0x vs 2.0x | **FCNCA** 52: chase +3.4%, 1.37x vs 2.0x
+- **ZS** 87 (CRWD-acquires-ZS headline, still single-source): chase +8.2%, 1.46x vs 2.0x
+- DROP: LIND (take-private, +24.5%, chase_priced_in), GOOGL (+5.9%, no news, chase_soft)
+- Harvest still pending (manual): NBIS, PANW above target; trims are blocked because the OTO stops hold every share.
+
+## Watch — stock_dip_scan 2026-11-30 12:13 ET
+
+- **SHOP** 72.9 (dip, soft): -3.0% on Black Friday GMV "disappointment" ($7.6B, +20%) after a +14.6% 5-day run-up; low 131.96, back to HOD 137.60. Diana WATCH. Re-run at $131-133 with vol >= 1.5x or on a hard catalyst; indicative stop ~$124. Pipeline journal/pipeline/2026-11-30-1213-SHOP/
+- **EBAY** 64.2 (dip, none): -4.7%, no company news (likely e-commerce sympathy with SHOP); 30d hit 62% on similar drops. Not pipelined (one fast-track per scan).
+- **LVS** 62.1 (dip, none): -5.4% "without company news" per GuruFocus; casino names weak premarket. Not pipelined.
+
 
 ## Watch — autopilot_morning 2026-11-30 10:46 ET (next slot candidates)
 

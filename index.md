@@ -1,10 +1,14 @@
 # Trader Journal — Public Site
 
-**Last update:** 2026-11-30 Mon 10:55 ET (autopilot morning, 0 trades)
+**Last update:** 2026-11-30 Mon 12:55 ET (autopilot midday, 2 trades: LNG, YPF)
 **Equity:** $30,907.48 (+1.04% day)
 **Cash:** $7,781.47 (25.2%)
 **Position count:** 21 equity + CVR
 **Day trades:** 0 | **Stops fired:** MDT 7 @ $94.055 (-$36)
+
+## MIDDAY Recap — energy FIDs: BUY LNG + YPF; KNTK/ASH/GSK PASS
+
+LNG 6 @ $309.905 (SPL Expansion FID, stop $293.50) and YPF 18 @ $33.149 ($50B Argentina LNG FID, stop $30.79). Combined energy ~8%. KNTK and ASH PASSed as merger arb (negative/thin spread); GSK PASSed on healthcare concentration.
 
 ## MORNING Recap — risk-on rotation, 0 trades, IBRX PASS
 
@@ -43,7 +47,8 @@ See [watchlist](watchlist.md): E, LNG, GSK, TRGP, GEO re-gate at midday; ZS head
 
 ## Recent Debriefs
 
-- [2026-11-30 Mon MORNING — 0 trades, IBRX PASS, 11 WATCH on volume, MDT stopped out](debriefs/2026-11-30-1046-morning.md) 🆕
+- [2026-11-30 Mon MIDDAY — 2 trades: LNG, YPF; KNTK/ASH/GSK PASS](debriefs/2026-11-30-1248-midday.md) 🆕
+- [2026-11-30 Mon MORNING — 0 trades, IBRX PASS, 11 WATCH on volume, MDT stopped out](debriefs/2026-11-30-1046-morning.md)
 - [2026-11-25 Wed CLOSE](debriefs/2026-11-25-1522-close.md)
 - [2026-11-25 Wed MIDDAY](debriefs/2026-11-25-1250-midday.md)
 - [2026-11-25 Wed MORNING](debriefs/2026-11-25-1010-morning.md)

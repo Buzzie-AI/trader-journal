@@ -1,42 +1,44 @@
 ---
 title: Portfolio
 ---
-# Portfolio Snapshot — 2026-11-30 10:55 ET (Mon, autopilot morning)
+# Portfolio Snapshot — 2026-11-30 12:55 ET (Mon, autopilot midday)
 
-**Equity:** $30,907.48 (+318.77, +1.04% vs Fri 11-27 close $30,588.71)
-**Cash:** $7,781.47 (25.2%)
-**Long value:** $23,126.01 (74.8%)
-**Positions:** 21 equity + CVR | **Unrealized P&L:** +$1,927
-**Trades today:** 0 | **Stops fired:** MDT 7 @ $94.055 (09:45 ET, stop $94) | **Nearest stop:** WMT 2.9% above
+**Equity:** $30,958.15 (+369.44, +1.21% vs Fri 11-27 close $30,588.71)
+**Cash:** $5,325.36 (17.2%)
+**Long value:** $25,632.79 (82.8%)
+**Positions:** 23 equity + CVR | **Unrealized P&L:** +$1,977
+**Trades today:** 2 (LNG 6 @ $309.905, YPF 18 @ $33.149) | **Stops fired:** MDT 7 @ $94.055 (09:45 ET)
 
 ## Current Positions
 
 | Ticker | Qty | Basis | Price | Day% | Unrl P&L | Stop | Stop dist | Weight |
 |--------|-----|-------|-------|------|----------|------|-----------|--------|
-| REGN | 2 | $737.32 | $974.02 | -1.8% | +$473 (+32.1%) | $918 GTC | 5.8% | 6.3% |
-| IESC | 10 | $168.97 | $193.37 | +8.2% | +$244 (+14.4%) | $180.8 GTC (OTO) | 6.5% | 6.3% |
-| NBIS | 12 | $77.92 | $95.98 | +7.3% | +$217 (+23.2%) | $89.05 GTC (OTO) | 7.2% | 3.7% |
-| PANW | 3 | $344.05 | $403.80 | +10.1% | +$179 (+17.4%) | $368.1 GTC (OTO) | 8.8% | 3.9% |
-| LOW | 8 | $217.92 | $237.95 | +0.6% | +$160 (+9.2%) | $223.14 GTC (OTO) | 6.2% | 6.2% |
-| CRWD | 5 | $204.95 | $231.87 | +6.8% | +$135 (+13.1%) | $213.42 GTC (OTO) | 8.0% | 3.8% |
-| HPE | 15 | $39.60 | $44.59 | +4.3% | +$75 (+12.6%) | $40.9 GTC (OTO) | 8.3% | 2.2% |
-| TEM | 11 | $52.23 | $58.28 | +4.2% | +$67 (+11.6%) | $54.14 GTC (OTO) | 7.1% | 2.1% |
-| ADI | 2 | $319.11 | $350.50 | +1.3% | +$63 (+9.8%) | $319.11 GTC (OTO) | 9.0% | 2.3% |
-| MRK | 7 | $133.62 | $142.58 | +0.9% | +$63 (+6.7%) | $136.53 GTC (OTO) | 4.2% | 3.2% |
-| WMT | 15 | $125.31 | $129.05 | -3.1% | +$56 (+3.0%) | $125.31 GTC (OTO) | 2.9% | 6.3% |
-| ABBV | 3 | $273.24 | $289.39 | -0.9% | +$48 (+5.9%) | $273.24 GTC | 5.6% | 2.8% |
-| TU | 46 | $9.60 | $10.62 | -1.6% | +$47 (+10.6%) | $10.3 GTC (OTO) | 3.0% | 1.6% |
-| UNH | 2 | $332.69 | $352.55 | +0.3% | +$40 (+6.0%) | $332.69 GTC (OTO) | 5.6% | 2.3% |
-| DIS | 6 | $121.16 | $127.19 | -0.0% | +$36 (+5.0%) | $114.5 GTC (OTO) | 10.0% | 2.5% |
-| SPCX | 4 | $127.27 | $135.83 | +1.7% | +$34 (+6.7%) | $118.25 GTC (OTO) | 12.9% | 1.8% |
-| BBIO | 10 | $87.39 | $88.47 | -2.9% | +$11 (+1.2%) | $81.28 GTC (OTO) | 8.1% | 2.9% |
-| JNJ | 3 | $270.38 | $273.79 | -0.6% | +$10 (+1.3%) | $257 GTC (OTO) | 6.1% | 2.7% |
-| PRVA | 60 | $25.71 | $25.67 | -1.2% | -$2 (-0.2%) | $23.91 GTC (OTO) | 6.9% | 5.0% |
-| SJM | 6 | $130.50 | $128.49 | +1.3% | -$12 (-1.5%) | $124.5 GTC (OTO) | 3.1% | 2.5% |
-| ADSK | 6 | $250.77 | $248.03 | -1.5% | -$16 (-1.1%) | $232.78 GTC (OTO) | 6.1% | 4.8% |
+| REGN | 2 | $737.32 | $971.47 | -2.1% | +$468 (+31.8%) | $918 GTC | 5.5% | 6.3% |
+| IESC | 10 | $168.97 | $193.81 | +8.5% | +$248 (+14.7%) | $180.8 GTC (OTO) | 6.7% | 6.3% |
+| NBIS | 12 | $77.92 | $97.41 | +8.9% | +$234 (+25.0%) | $89.05 GTC (OTO) | 8.6% | 3.8% |
+| PANW | 3 | $344.05 | $408.02 | +11.2% | +$192 (+18.6%) | $380.12 GTC (OTO) | 6.8% | 4.0% |
+| LOW | 8 | $217.92 | $238.45 | +0.8% | +$164 (+9.4%) | $223.14 GTC (OTO) | 6.4% | 6.2% |
+| CRWD | 5 | $204.95 | $234.07 | +7.8% | +$146 (+14.2%) | $213.42 GTC (OTO) | 8.8% | 3.8% |
+| HPE | 15 | $39.60 | $45.03 | +5.3% | +$81 (+13.7%) | $42.2 GTC (OTO) | 6.3% | 2.2% |
+| ADI | 2 | $319.11 | $357.28 | +3.3% | +$76 (+12.0%) | $330.17 GTC (OTO) | 7.6% | 2.3% |
+| TEM | 11 | $52.23 | $58.39 | +4.4% | +$68 (+11.8%) | $54.14 GTC (OTO) | 7.3% | 2.1% |
+| WMT | 15 | $125.31 | $129.45 | -2.8% | +$62 (+3.3%) | $125.31 GTC (OTO) | 3.2% | 6.3% |
+| MRK | 7 | $133.62 | $141.92 | +0.4% | +$58 (+6.2%) | $136.53 GTC (OTO) | 3.8% | 3.2% |
+| TU | 46 | $9.60 | $10.68 | -1.0% | +$50 (+11.3%) | $10.3 GTC (OTO) | 3.6% | 1.6% |
+| ABBV | 3 | $273.24 | $289.66 | -0.8% | +$49 (+6.0%) | $273.24 GTC | 5.7% | 2.8% |
+| UNH | 2 | $332.69 | $353.06 | +0.5% | +$41 (+6.1%) | $332.69 GTC (OTO) | 5.8% | 2.3% |
+| DIS | 6 | $121.16 | $127.62 | +0.3% | +$39 (+5.3%) | $114.5 GTC (OTO) | 10.3% | 2.5% |
+| SPCX | 4 | $127.27 | $136.47 | +2.2% | +$37 (+7.2%) | $127.27 GTC (OTO) | 6.7% | 1.8% |
+| JNJ | 3 | $270.38 | $272.34 | -1.2% | +$6 (+0.7%) | $257 GTC (OTO) | 5.6% | 2.6% |
+| BBIO | 10 | $87.39 | $87.84 | -3.6% | +$5 (+0.5%) | $81.28 GTC (OTO) | 7.5% | 2.8% |
+| LNG | 6 | $309.90 | $310.32 | +1.7% | +$2 (+0.1%) | $293.5 GTC (OTO) | 5.4% | 6.0% |
+| YPF | 18 | $33.15 | $33.22 | +4.3% | +$1 (+0.2%) | $30.79 GTC (OTO) | 7.3% | 1.9% |
+| PRVA | 60 | $25.71 | $25.68 | -1.1% | -$2 (-0.1%) | $23.91 GTC (OTO) | 6.9% | 5.0% |
+| SJM | 6 | $130.50 | $129.24 | +1.9% | -$8 (-1.0%) | $124.5 GTC (OTO) | 3.7% | 2.5% |
+| ADSK | 6 | $250.77 | $244.04 | -3.1% | -$40 (-2.7%) | $232.78 GTC (OTO) | 4.6% | 4.7% |
 | 737CVR019 | 4.06 | $0 | n/a | n/a | n/a | CVR line (no stop) | n/a | 0.0% |
 
-Stop ratchet moved CRWD, UNH, TEM, PANW, NBIS, MRK, IESC, HPE and ADI this morning. NBIS and PANW are through target; Harvest trims are blocked because the OTO stop leg holds every share (see the morning debrief).
+New today: LNG and YPF (energy, about 8% combined). NBIS and PANW are through target; Harvest trims are still blocked by the OTO stop legs.
 
 ## Allocation
 
@@ -49,31 +51,33 @@ Stop ratchet moved CRWD, UNH, TEM, PANW, NBIS, MRK, IESC, HPE and ADI this morni
 | Telecom | TU | $488 | 1.6% |
 | Cash | | $7,781 | 25.2% |
 
-## Open Orders (21 stop-losses, all GTC sell stops)
+## Open Orders (23 stop-losses, all GTC sell stops)
 
-| Ticker | Qty | Stop | Class |
-|--------|-----|------|-------|
-| ABBV | 3 | $273.24 | simple |
-| ADI | 2 | $319.11 | OTO stop leg |
-| ADSK | 6 | $232.78 | OTO stop leg |
-| BBIO | 10 | $81.28 | OTO stop leg |
-| CRWD | 5 | $213.42 | OTO stop leg |
-| DIS | 6 | $114.5 | OTO stop leg |
-| HPE | 15 | $40.9 | OTO stop leg |
-| IESC | 10 | $180.8 | OTO stop leg |
-| JNJ | 3 | $257 | OTO stop leg |
-| LOW | 8 | $223.14 | OTO stop leg |
-| MRK | 7 | $136.53 | OTO stop leg |
-| NBIS | 12 | $89.05 | OTO stop leg |
-| PANW | 3 | $368.1 | OTO stop leg |
-| PRVA | 60 | $23.91 | OTO stop leg |
-| REGN | 2 | $918 | simple |
-| SJM | 6 | $124.5 | OTO stop leg |
-| SPCX | 4 | $118.25 | OTO stop leg |
-| TEM | 11 | $54.14 | OTO stop leg |
-| TU | 46 | $10.3 | OTO stop leg |
-| UNH | 2 | $332.69 | OTO stop leg |
-| WMT | 15 | $125.31 | OTO stop leg |
+| Ticker | Qty | Stop | TIF | Class |
+|---|---|---|---|---|
+| ABBV | 3 | $273.24 | gtc | simple |
+| ADI | 2 | $330.17 | gtc | oto |
+| ADSK | 6 | $232.78 | gtc | oto |
+| BBIO | 10 | $81.28 | gtc | oto |
+| CRWD | 5 | $213.42 | gtc | oto |
+| DIS | 6 | $114.5 | gtc | oto |
+| HPE | 15 | $42.2 | gtc | oto |
+| IESC | 10 | $180.8 | gtc | oto |
+| JNJ | 3 | $257 | gtc | oto |
+| LNG | 6 | $293.5 | gtc | oto |
+| LOW | 8 | $223.14 | gtc | oto |
+| MRK | 7 | $136.53 | gtc | oto |
+| NBIS | 12 | $89.05 | gtc | oto |
+| PANW | 3 | $380.12 | gtc | oto |
+| PRVA | 60 | $23.91 | gtc | oto |
+| REGN | 2 | $918 | gtc | simple |
+| SJM | 6 | $124.5 | gtc | oto |
+| SPCX | 4 | $127.27 | gtc | oto |
+| TEM | 11 | $54.14 | gtc | oto |
+| TU | 46 | $10.3 | gtc | oto |
+| UNH | 2 | $332.69 | gtc | oto |
+| WMT | 15 | $125.31 | gtc | oto |
+| YPF | 18 | $30.79 | gtc | oto |
 
 ## Recently Closed
 
