@@ -1,10 +1,10 @@
 # Trader Journal — Public Site
 
-**Last update:** 2026-12-01 12:53 ET Tue (autopilot_midday: 0 trades)
-**Equity:** $31,357.27 (+1.22% day)
-**Cash:** $6,548.41 (20.9%)
-**Position count:** 23 equity + CVR
-**Trades today:** 0 | **Stops fired:** none
+**Last update:** 2026-12-01 16:20 ET Tue (eod_summary: 1 buy NOK, 1 TEM trim)
+**Equity:** $31,264.22 (+0.92% day)
+**Cash:** $4,679.18 (15.0%)
+**Position count:** 24 equity + CVR
+**Trades today:** 1 buy (NOK) + 1 TEM trim | **Stops fired:** none
 
 ## MIDDAY Recap (Tue 12-01): 0 trades, LMT WATCH, 31 volume-gated
 
@@ -35,33 +35,34 @@ LNG 6 @ $309.905 (SPL Expansion FID, stop $293.50) and YPF 18 @ $33.149 ($50B Ar
 
 Tech, semis and cyber led (XLK +1.1%, QQQ +0.8%) while staples lagged (XLP -1.6%, WMT -3.1%). The rotation lifted the tech book (PANW +10.1%, IESC +8.2%, NBIS +7.3%, CRWD +6.8%) and pushed NBIS and PANW through their targets. Mercury's 37 alerts produced six scores at 70 or above (E, LNG, GSK, TRGP, SNY, GEHC), but all were held at the volume gate (0.26-1.25x). IBRX (sBLA for ANKTIVA) was the one pipeline: Diana PASS on dilution overhang. Harvest trims on NBIS and PANW are blocked because OTO stop legs hold every share. An unverified ZS/CRWD acquisition headline is flagged for Iris on the next run. Oracle calendar is 20 days stale.
 
-## Positions (Mon 11/30 close)
+## Positions (Tue 12/01 close)
 
 | Ticker | Qty | Basis | Price | Day% | Unrl P&L | Stop | Stop dist | Weight |
 |--------|-----|-------|-------|------|----------|------|-----------|--------|
-| REGN | 2 | $737.32 | $969.60 | -2.3% | +$465 (+31.5%) | $918 GTC | 5.3% | 6.3% |
-| IESC | 10 | $168.97 | $191.25 | +7.1% | +$223 (+13.2%) | $180.8 GTC (OTO) | 5.5% | 6.2% |
-| NBIS | 12 | $77.92 | $95.71 | +7.0% | +$213 (+22.8%) | $89.05 GTC (OTO) | 7.0% | 3.7% |
-| PANW | 3 | $344.05 | $404.06 | +10.2% | +$180 (+17.4%) | $380.12 GTC (OTO) | 5.9% | 3.9% |
-| CRWD | 5 | $204.95 | $235.08 | +8.2% | +$151 (+14.7%) | $213.42 GTC (OTO) | 9.2% | 3.8% |
-| LOW | 8 | $217.92 | $236.67 | +0.1% | +$150 (+8.6%) | $223.14 GTC (OTO) | 5.7% | 6.1% |
-| TEM | 11 | $52.23 | $60.00 | +7.3% | +$86 (+14.9%) | $56.05 GTC (OTO) | 6.6% | 2.1% |
-| HPE | 15 | $39.60 | $44.64 | +4.4% | +$76 (+12.7%) | $42.2 GTC (OTO) | 5.5% | 2.2% |
-| WMT | 15 | $125.31 | $129.85 | -2.5% | +$68 (+3.6%) | $125.31 GTC (OTO) | 3.5% | 6.3% |
-| MRK | 7 | $133.62 | $142.16 | +0.6% | +$60 (+6.4%) | $136.53 GTC (OTO) | 4.0% | 3.2% |
-| ADI | 2 | $319.11 | $348.94 | +0.9% | +$60 (+9.3%) | $330.17 GTC (OTO) | 5.4% | 2.3% |
-| ABBV | 3 | $273.24 | $291.00 | -0.3% | +$53 (+6.5%) | $273.24 GTC | 6.1% | 2.8% |
-| TU | 46 | $9.60 | $10.58 | -1.9% | +$45 (+10.2%) | $10.3 GTC (OTO) | 2.7% | 1.6% |
-| DIS | 6 | $121.16 | $128.59 | +1.1% | +$45 (+6.1%) | $121.16 GTC (OTO) | 5.8% | 2.5% |
-| UNH | 2 | $332.69 | $354.20 | +0.8% | +$43 (+6.5%) | $332.69 GTC (OTO) | 6.1% | 2.3% |
-| SPCX | 4 | $127.27 | $136.95 | +2.5% | +$39 (+7.6%) | $127.27 GTC (OTO) | 7.1% | 1.8% |
-| BBIO | 10 | $87.39 | $89.11 | -2.2% | +$17 (+2.0%) | $81.28 GTC (OTO) | 8.8% | 2.9% |
-| PRVA | 60 | $25.71 | $25.90 | -0.3% | +$11 (+0.7%) | $23.91 GTC (OTO) | 7.7% | 5.0% |
-| LNG | 6 | $309.90 | $311.16 | +2.0% | +$8 (+0.4%) | $293.5 GTC (OTO) | 5.7% | 6.0% |
-| JNJ | 3 | $270.38 | $271.44 | -1.5% | +$3 (+0.4%) | $257 GTC (OTO) | 5.3% | 2.6% |
-| SJM | 6 | $130.50 | $130.46 | +2.8% | -$0 (-0.0%) | $124.5 GTC (OTO) | 4.6% | 2.5% |
-| YPF | 18 | $33.15 | $33.11 | +4.0% | -$1 (-0.1%) | $30.79 GTC (OTO) | 7.0% | 1.9% |
-| ADSK | 6 | $250.77 | $241.58 | -4.1% | -$55 (-3.7%) | $232.78 GTC (OTO) | 3.6% | 4.7% |
+| REGN | 2 | $737.32 | $977.83 | +0.8% | +$481 (+32.6%) | $918 GTC | 6.1% | 6.3% |
+| IESC | 10 | $168.97 | $205.01 | +7.2% | +$360 (+21.3%) | $192.62 GTC (OTO) | 6.0% | 6.6% |
+| LOW | 8 | $217.92 | $236.70 | +0.0% | +$150 (+8.6%) | $223.14 GTC (OTO) | 5.7% | 6.1% |
+| NBIS | 6 | $77.92 | $102.60 | +7.6% | +$148 (+31.7%) | $100.18 GTC | 2.4% | 2.0% |
+| CRWD | 5 | $204.95 | $230.26 | -2.1% | +$127 (+12.4%) | $213.42 GTC (OTO) | 7.3% | 3.7% |
+| PANW | 2 | $344.05 | $394.94 | -2.2% | +$102 (+14.8%) | $380.12 GTC | 3.8% | 2.5% |
+| HPE | 15 | $39.60 | $46.31 | +3.7% | +$101 (+16.9%) | $43.5 GTC (OTO) | 6.1% | 2.2% |
+| ADI | 2 | $319.11 | $369.00 | +5.2% | +$100 (+15.6%) | $341.22 GTC (OTO) | 7.5% | 2.4% |
+| TEM | 9 | $52.23 | $61.91 | +3.4% | +$87 (+18.5%) | $59.88 GTC | 3.3% | 1.8% |
+| LNG | 6 | $309.90 | $320.22 | +2.9% | +$62 (+3.3%) | $293.5 GTC (OTO) | 8.3% | 6.1% |
+| DIS | 6 | $121.16 | $130.96 | +1.8% | +$59 (+8.1%) | $124.48 GTC (OTO) | 4.9% | 2.5% |
+| MRK | 7 | $133.62 | $141.71 | -0.3% | +$57 (+6.1%) | $136.53 GTC (OTO) | 3.7% | 3.2% |
+| TU | 46 | $9.60 | $10.46 | -0.9% | +$40 (+9.0%) | $10.3 GTC (OTO) | 1.5% | 1.5% |
+| SPCX | 4 | $127.27 | $136.82 | -0.8% | +$38 (+7.5%) | $127.27 GTC (OTO) | 7.0% | 1.8% |
+| ABBV | 3 | $273.24 | $285.01 | -2.1% | +$35 (+4.3%) | $273.24 GTC | 4.1% | 2.7% |
+| UNH | 2 | $332.69 | $350.15 | -1.4% | +$35 (+5.2%) | $332.69 GTC (OTO) | 5.0% | 2.2% |
+| WMT | 15 | $125.31 | $127.56 | -1.9% | +$34 (+1.8%) | $125.31 GTC (OTO) | 1.8% | 6.1% |
+| YPF | 18 | $33.15 | $34.49 | +4.2% | +$24 (+4.0%) | $33.15 GTC (OTO) | 3.9% | 2.0% |
+| NOK | 230 | $8.13 | $8.11 | +2.5% | -$4 (-0.2%) | $7.55 GTC (OTO) | 6.9% | 6.0% |
+| PRVA | 60 | $25.71 | $25.62 | -1.1% | -$5 (-0.4%) | $23.91 GTC (OTO) | 6.7% | 4.9% |
+| SJM | 6 | $130.50 | $129.06 | -1.1% | -$9 (-1.1%) | $124.5 GTC (OTO) | 3.5% | 2.5% |
+| JNJ | 3 | $270.38 | $266.35 | -1.7% | -$12 (-1.5%) | $257 GTC (OTO) | 3.5% | 2.6% |
+| BBIO | 10 | $87.39 | $85.93 | -3.6% | -$15 (-1.7%) | $81.28 GTC (OTO) | 5.4% | 2.7% |
+| ADSK | 6 | $250.77 | $247.80 | +2.6% | -$18 (-1.2%) | $232.78 GTC (OTO) | 6.1% | 4.8% |
 | 737CVR019 | 4.06 | $0 | n/a | n/a | n/a | CVR line (no stop) | n/a | 0.0% |
 
 ## Watchlist
@@ -70,6 +71,8 @@ See [watchlist](watchlist.md): FCNCA whole-share re-gate at the open; NVDA, PLTR
 
 ## Recent Debriefs
 
+- [2026-12-01 Tue CLOSE — 0 trades, AMD/BWXT/IONS/TTE/AMZN WATCH](debriefs/2026-12-01-1520-close.md) 🆕
+- [2026-12-01 Tue MIDDAY — 0 trades, LMT WATCH](debriefs/2026-12-01-1248-midday.md)
 - [2026-12-01 Tue MORNING — 0 trades, CNC WATCH, E/SKHY PASS, 48 WATCH on volume](debriefs/2026-12-01-1026-morning.md) 🆕
 - [2026-11-30 Mon CLOSE — 0 trades, FCNCA BUY failed Marcus, 14 WATCH on volume](debriefs/2026-11-30-1520-close.md)
 - [2026-11-30 Mon MIDDAY — 2 trades: LNG, YPF; KNTK/ASH/GSK PASS](debriefs/2026-11-30-1248-midday.md)

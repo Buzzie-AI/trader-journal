@@ -1,7 +1,23 @@
 ---
 title: "Watchlist"
 ---
-# Watchlist — Last update 2026-12-01 12:52 ET (autopilot_midday)
+# Watchlist — Last update 2026-12-01 16:20 ET (eod_summary)
+
+## EOD summary — 2026-12-01
+
+- **Account:** equity $31,264.22 vs $30,979.83 last close (**+0.92%**, +$284). Cash $4,679.18 (15.0%). Circuit breaker clear.
+- **Trades executed (1 buy, 1 trim):** NOK 230 @ 8.1271 (catalyst_fasttrack 13:14 ET, buy `6542ad79-8367-4656-bbb0-e1eb73f7ae5e` filled, OTO stop 7.55 `6eaf670c-900f-4cb4-86fd-463f57db7b1f` live). Harvest trim TEM 2 @ 63.585 (`84446fc7-d9b6-4b74-8e89-3c488417fd65` filled; remaining 9 stopped at 59.88).
+- **Blocked:** none by Marcus. Autopilot close: 6 evaluated, 0 trades; AMD/BWXT/IONS/TTE/AMZN pre-gate WATCH on volume, PLTR dropped as soft chase. LMT pipeline WATCH (routine backlog).
+- **Stops fired:** none. Stop coverage 24/24 whole-share positions (plus the 737CVR019 CVR, no stop possible). Stops ratcheted today: IESC 192.62, NBIS 100.18, TEM 59.88, DIS 124.48, YPF 33.15, HPE 43.5, ADI 341.22.
+- **Closest to stop:** TU 10.46 vs 10.30 (1.5%), WMT 127.56 vs 125.31 (1.8%), NBIS 102.6 vs 100.18 (2.4%), YPF 34.49 vs 33.15, ADSK 247.8 vs 232.78 (6%). None breached.
+- **Movers in book:** IESC +7.2%, NBIS +7.6%, ADI +5.2%, YPF +4.2%, HPE +3.7%, TEM +3.4%. Down: PANW -2.2%, CRWD -2.1%, ABBV -2.1%, WMT -1.9%, BBIO -3.6%.
+- **Market movers at the close:** all micro-cap / warrant / SPAC names (CRIS, JEM, AMBR, GLAS, WHLR, LRE), none in the $10B+ universe.
+- **Carry-over to tomorrow:** CNC, LMT, LLY, GWW, BA, VRTX volume-gated WATCH re-gates; WDAY (soft downgrade dip ~69). Oracle calendar still stale, run /oracle.
+
+
+## New position — catalyst_fasttrack 2026-12-01 13:17 ET
+
+- **NOK** BOUGHT 230 @ $8.1271 (OTO stop $7.55, target $9.00, ~6%). Catalyst: Neysa (India) AI networking fabric contract. Pipeline `journal/pipeline/2026-12-01-1314-NOK/`. Victor ELEVATED: volume 0.91x borderline, contract size undisclosed.
 
 ## Watch — autopilot_midday 2026-12-01 12:48 ET (next slot candidates)
 
@@ -471,3 +487,4 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Day P&L $0 (0.00%): equity $30,208.02 = last equity; cash $7,123 (23.6%); long value $23,085 across 22 positions + CVR 737CVR019. All 22 have live GTC stops (qty_available 0 on every one).
 - Stops within 5% of the 11-25 close: **MDT 96.06 vs 94 (2.1%)**, SJM 130.06 vs 124.5 (4.3%), TU 10.80 vs 10.30 (4.6%), MRK 140.29 vs 133.62 (4.8%, breakeven), WMT 131.94 vs 125.31 (5.0%, breakeven). Biggest open gains: REGN +$489 (+33%), LOW +$142, WMT +$100, NBIS +$85 (stop at breakeven 77.92).
 - Carry to 2026-11-27 (half day, close 13:00 ET): pre-gate WATCH RTX, HEI, PCG, GE, UBS, ZTS; MU dip WATCH (soft sector catalyst). Daily budget resets to $5K, but cash is $7,123 against a $2K reserve, so about $5.1K is deployable.
+- 2026-12-01 close WATCH (vol-gated): AMD (chase, needs 2.0x), BWXT, IONS
