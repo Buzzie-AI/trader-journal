@@ -1,10 +1,14 @@
 # Trader Journal — Public Site
 
-**Last update:** 2026-12-01 10:45 ET Tue (autopilot_morning: 0 trades)
-**Equity:** $31,182.82 (+0.66% day)
-**Cash:** $5,381.52 (17.3%)
+**Last update:** 2026-12-01 12:53 ET Tue (autopilot_midday: 0 trades)
+**Equity:** $31,357.27 (+1.22% day)
+**Cash:** $6,548.41 (20.9%)
 **Position count:** 23 equity + CVR
 **Trades today:** 0 | **Stops fired:** none
+
+## MIDDAY Recap (Tue 12-01): 0 trades, LMT WATCH, 31 volume-gated
+
+38 new Mercury alerts were scored and the morning WATCH list was re-gated. Only LMT ($1.8B Navy award, 0.98x) cleared the volume pre-gate. The pipeline returned WATCH because management flagged a "legacy program drag" at the UBS conference today. LLY (FDA Inluriyo) and GWW (2026 outlook raise) scored 80 but are at 0.66x/0.43x volume. Semis are leading (SMH +3.8%); the book is +1.2% (NBIS +12%, YPF +7%, TEM +7%, IESC +6%).
 
 ## MORNING Recap (Tue 12-01): 0 trades, CNC WATCH, E/SKHY PASS, 48 volume-gated
 

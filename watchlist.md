@@ -1,7 +1,20 @@
 ---
 title: "Watchlist"
 ---
-# Watchlist — Last update 2026-12-01 10:45 ET (autopilot_morning)
+# Watchlist — Last update 2026-12-01 12:52 ET (autopilot_midday)
+
+## Watch — autopilot_midday 2026-12-01 12:48 ET (next slot candidates)
+
+- **LMT** 83: pipeline WATCH (`journal/pipeline/2026-12-01-1249-LMT/`). The $1.8B Navy award is about 1.3% of the ~$139B cap, routine backlog. At the UBS conference today, management flagged a "legacy program drag". LMT is -1.3% while SPY is +0.9%. Re-enter if the drag is unquantified or carries no charge, and price holds $593 on >= 1.0x volume (Victor plan: 3 sh, stop $579).
+- New hard catalysts, volume-gated at the 12:32 ET B0: **LLY** 80 (FDA Inluriyo + Verzenio; Canada Foundayo) 0.66x | **GWW** 80 (2026 sales outlook raised) 0.43x.
+- Morning re-gates, still WATCH (B0 12:32 ET): BA 0.87x | VRTX 0.77x | CNC 0.77x (now -5.1%, still falling with managed care) | HAL 0.71x | MDT 0.65x | GILD 0.56x | GEHC 0.54x | BWXT 0.53x | FCNCA 0.44x | WPM 0.42x | MNDY 0.40x | ABT 0.38x | CTSH 0.37x | EMBJ 0.35x | GEO 0.34x | WFRD 0.30x | LDOS 0.28x | LHX 0.27x | CMS 0.47x. The chases are TSM (+3.4%, 0.76x), TRGP (+4.3%, 0.75x) and PLTR (+6.7%, 1.02x); each needs 2.0x.
+- None/soft-class alerts, WATCH: ICE 0.56x, COF 0.40x, FDX 0.44x, TD 0.61x and CMBT 0.82x each need 3.0x; FFIV (soft, talks) is at 0.38x against 1.5x. RIG DROP chase_soft (+3.05%).
+
+## Watch — stock_dip_scan 2026-12-01 11:12 ET
+
+- **WDAY** 69.4 (dip, soft): -3.3% @ $171.66 on a Seeking Alpha downgrade ("growth slows"); software peers are up, so the move is stock-specific. 24% below the 52-week high. History is mixed (n=147 3-6% drops since 2020: 30d hit rate 50%, avg +2.1%). Pre-gate WATCH: vol 1.11x < 1.5x (soft non-chase). Re-gate if vol >= 1.5x. Pipeline journal/pipeline/2026-12-01-1112-WDAY/
+- WYNN ~63 (Macau November GGR fell; -3.5%, 1.0x) was excluded because its cap is ~$8.8B, under the $10B floor. CAH recovered to -2.96%, under the 3% threshold (1.31x, no catalyst; seen at the Evercore conference). HCA/ELV (managed care/hospital weakness, same group as CNC at 10:29) are under 1.0x 20d vol (0.88x/0.62x). Healthcare is already about 27% of the portfolio.
+- CAH ~59 (dip, no catalyst, stock_dip_scan 12:13): -3.05% @ $272.24, 1.61x 20d vol; only news is constructive Evercore HealthCONx commentary, so the move looks like sector-wide healthcare selling (HCA/ELV/CNC). Pre-gate WATCH: a no-catalyst entry needs >= 3.0x. Re-check if a catalyst appears or volume reaches 3x.
 
 ## Watch — autopilot_morning 2026-12-01 10:26 ET (next slot candidates)
 
