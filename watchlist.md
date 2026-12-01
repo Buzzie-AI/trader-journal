@@ -1,7 +1,15 @@
 ---
 title: "Watchlist"
 ---
-# Watchlist — Last update 2026-11-30 16:20 ET (eod_summary)
+# Watchlist — Last update 2026-12-01 10:45 ET (autopilot_morning)
+
+## Watch — autopilot_morning 2026-12-01 10:26 ET (next slot candidates)
+
+- **CNC** 80: pipeline WATCH (`journal/pipeline/2026-12-01-1029-CNC/`). The CMS MA auto-enroll proposal is not what is moving CNC; it is down -3.3% with managed care. Re-run if it holds above $63.3 and decouples from ELV/MOH/CVS/UNH. Healthcare is already 27%.
+- **E** 79: pipeline PASS (energy/Argentina-LNG concentration with YPF + LNG; no Atlas edge). **SKHY** 61: pipeline PASS (Ohio fab "nothing decided" per SK hynix).
+- Volume-gated hard catalysts to re-gate at midday (B0 vol at 10:12 ET): LMT 86 ($1.8B Navy) 0.53x | TSM 84 ($500B US AI build) 0.80x | ABT 82 (FDA Amulet 360) 0.30x | LHX 80 ($462M) 0.18x | MDT 79 (FDA RDN) 0.41x | WPM 79 ($1.3B stream) 0.39x | GILD 76 0.43x | LDOS 70 0.27x | BWXT 70 0.36x | CTSH 69 0.40x | HAL 69 0.63x | BA 69 0.53x | WFRD 61 0.17x
+- Re-gates of 11-30 WATCH, still WATCH: TRGP 74 (chase, 0.71x < 2.0x), PLTR 73 (chase +5.4%, 1.13x < 2.0x), CMS 73 0.35x, GEHC 69 0.26x, EMBJ 68 0.39x, MNDY 64 0.17x, GEO 63 0.34x, FCNCA 54 0.24x (-1.6%). VRTX dip ~63: 0.64x, and the dip did not extend.
+- Soft/none class (they need 1.5x or 3.0x): MO, BABA, AON, NFLX, TTE (1.12x), DUK, NTR, BX, NEE, V, AAPL, APO, QCOM, VZ, NET, UL, JD, NTES, NGG, NU, APG, BR, TTEK, ECHO, TEX. BE DROP (chase priced in, +14.6%).
 
 ## EOD summary — 2026-11-30
 

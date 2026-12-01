@@ -1,10 +1,19 @@
 # Trader Journal — Public Site
 
-**Last update:** 2026-11-30 16:20 ET Mon (EOD summary: 2 trades, 1 blocked, 1 stop fired)
-**Equity:** $30,974.98 (+1.26% day)
-**Cash:** $5,381.52 (17.4%)
+**Last update:** 2026-12-01 10:45 ET Tue (autopilot_morning: 0 trades)
+**Equity:** $31,182.82 (+0.66% day)
+**Cash:** $5,381.52 (17.3%)
 **Position count:** 23 equity + CVR
-**Trades today:** 2 (LNG, YPF) | **Stops fired:** MDT 7 @ $94.055 (-$36)
+**Trades today:** 0 | **Stops fired:** none
+
+## MORNING Recap (Tue 12-01): 0 trades, CNC WATCH, E/SKHY PASS, 48 volume-gated
+
+68 overnight and pre-market Mercury alerts were scored, and yesterday's WATCH list was re-gated. Only CNC (CMS MA auto-enroll), E (Argentina LNG FID) and SKHY (Ohio DRAM fab) cleared the volume pre-gate. All three were stopped on substance:
+- CNC is falling with the managed-care group, not on its catalyst (WATCH).
+- E would double the Argentina-LNG bet already held through YPF.
+- SK hynix said the Ohio fab is "nothing decided".
+
+LMT ($1.8B Navy), TSM, ABT, LHX and the rest of the hard catalysts are re-gated at midday as volume builds. NBIS, PANW and TEM are now past target; their trims are still blocked by the OTO stop legs.
 
 ## EOD — +1.26% day; LNG + YPF bought, FCNCA blocked, MDT stopped out
 
@@ -57,7 +66,8 @@ See [watchlist](watchlist.md): FCNCA whole-share re-gate at the open; NVDA, PLTR
 
 ## Recent Debriefs
 
-- [2026-11-30 Mon CLOSE — 0 trades, FCNCA BUY failed Marcus, 14 WATCH on volume](debriefs/2026-11-30-1520-close.md) 🆕
+- [2026-12-01 Tue MORNING — 0 trades, CNC WATCH, E/SKHY PASS, 48 WATCH on volume](debriefs/2026-12-01-1026-morning.md) 🆕
+- [2026-11-30 Mon CLOSE — 0 trades, FCNCA BUY failed Marcus, 14 WATCH on volume](debriefs/2026-11-30-1520-close.md)
 - [2026-11-30 Mon MIDDAY — 2 trades: LNG, YPF; KNTK/ASH/GSK PASS](debriefs/2026-11-30-1248-midday.md)
 - [2026-11-30 Mon MORNING — 0 trades, IBRX PASS, 11 WATCH on volume, MDT stopped out](debriefs/2026-11-30-1046-morning.md)
 - [2026-11-25 Wed CLOSE](debriefs/2026-11-25-1522-close.md)
