@@ -1,5 +1,5 @@
 ---
-title: "Watchlist"
+title: Watchlist
 ---
 # Watchlist — Last update 2026-12-01 16:20 ET (eod_summary)
 
@@ -488,3 +488,19 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Stops within 5% of the 11-25 close: **MDT 96.06 vs 94 (2.1%)**, SJM 130.06 vs 124.5 (4.3%), TU 10.80 vs 10.30 (4.6%), MRK 140.29 vs 133.62 (4.8%, breakeven), WMT 131.94 vs 125.31 (5.0%, breakeven). Biggest open gains: REGN +$489 (+33%), LOW +$142, WMT +$100, NBIS +$85 (stop at breakeven 77.92).
 - Carry to 2026-11-27 (half day, close 13:00 ET): pre-gate WATCH RTX, HEI, PCG, GE, UBS, ZTS; MU dip WATCH (soft sector catalyst). Daily budget resets to $5K, but cash is $7,123 against a $2K reserve, so about $5.1K is deployable.
 - 2026-12-01 close WATCH (vol-gated): AMD (chase, needs 2.0x), BWXT, IONS
+
+## Autopilot morning 2026-12-02 10:10 ET
+- WATCH MDB (pipeline WATCH, no base after -16%), NTAP (margin hit, wait hold above 170). Pre-gate/volume or slot-cap: HQY (chase, 1.05x), PFE 0.49x, XOM 0.38x, PK 0.48x, DCI chase 0.91x. DROP: ARGX, GTLB (chase_priced_in).
+- Bought CRDO 7@109.45 (stop 100.90), OKTA 4@207.37 (stop 195.00), CBRL 20@75.34 (stop 70.03).
+- 2026-12-02 AMAT/LRCX/INTC/ESTC WATCH (stock_dip_scan 10:13): -3.7..-4.4% on semis/software sector rotation (soft), pre-gate volume 0.3-0.69x < 1.5x, no agents run. Re-check on volume build.
+
+## Watch - autopilot_midday 2026-12-02 12:48 ET
+
+- **PINS** (reported acquisition interest, B0 PASS 1.64x non_chase) and **AMZN** (1.25x): cash-blocked (cash $2,174, floor $2,000, min order $300). Pipeline them at the next slot if cash is freed. KKR 0.46x, DTE 0.60x volume WATCH. ILMN chase 0.86x dropped.
+
+## 2026-12-02 EOD snapshot
+- Trades today: 3 buys, all OTO with stops, filled 10:06-10:09 ET: CRDO 7@109.45 (stop 100.90), OKTA 4@207.37 (stop 195.00), CBRL 20@75.34 (stop 70.03). Stop ratchets: CRWD 221.89, UNH 341.04, LOW 228.35, LNG 309.90. Stops fired: none.
+- Blocked/WATCH: PINS (B0 PASS 1.64x) and AMZN (1.25x) cash-blocked (cash $2,174 vs $2,000 floor, min order $300); KKR 0.46x, DTE 0.60x volume; MDB/NTAP pipeline WATCH; AMAT/LRCX/INTC/ESTC soft sector selloff.
+- Movers: micro-cap/warrant noise only; nothing in quality universe.
+- Day P&L +$130 (+0.42%): equity $31,418.04 vs $31,287.74; cash $2,174 (6.9%); long value $29,244 across 27 positions + CVR 737CVR019.
+- Carry: PINS, AMZN (need cash), KKR, DTE, MDB, NTAP.
