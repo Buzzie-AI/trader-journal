@@ -1,6 +1,3 @@
----
-title: Watchlist
----
 # Watchlist — Last update 2026-12-01 16:20 ET (eod_summary)
 
 ## EOD summary — 2026-12-01
@@ -504,3 +501,24 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Movers: micro-cap/warrant noise only; nothing in quality universe.
 - Day P&L +$130 (+0.42%): equity $31,418.04 vs $31,287.74; cash $2,174 (6.9%); long value $29,244 across 27 positions + CVR 737CVR019.
 - Carry: PINS, AMZN (need cash), KKR, DTE, MDB, NTAP.
+
+## Watch - autopilot_morning 2026-12-03 10:07 ET
+- Pre-gate WATCH (volume): INCY 0.49x (Ph3 positive), NVO 0.76x (Ozempic pill FDA), COST 0.82x (soft), STM 0.35x (soft), PINS 0.55x, AMZN 0.74x, KKR 0.30x. Re-check on volume build.
+- DROP chase_priced_in: BIIB +12.8%, SAIC +12%, FIVE +8.6%, NTSK +28%.
+
+## Dip-buy - stock_dip_scan 2026-12-03 12:20 ET
+- HRL: BUY 27 @ 19.0885 (OTO stop 18.40, target 21.50), Q4 miss + weak FY27 guide, vol 5.0x. Pipeline journal/pipeline/2026-12-03-1215-HRL/. MSTR blocked soft_catalyst; AI/MRNA unprofitable.
+
+## Watch - autopilot_midday 2026-12-03 12:50 ET
+- Pre-gate WATCH (volume, adj ratio): E 0.66x (Junin-5 drilling / Kutei gas find), NVO 0.73x, INCY 0.71x, AMZN 0.65x, KKR 0.31x, PINS 1.18x (chase +3.7%, needs 2.0x), NVCR 0.55x and HSBC 1.0x (soft, need 1.5x). Re-check on volume build. BB/CVX alerts are ticker mismatches (BIC, Carvolix), not BlackBerry/Chevron.
+
+## Dip-scan WATCH - stock_dip_scan 2026-12-03 13:15 ET
+- CPRT -5.3% (1.17x), JKHY -4.9% (1.14x), HUBS -6.3% (0.77x): soft analyst-downgrade dips, need 1.5x. CRCL -8.8% (1.99x) single-analyst downgrade (Seaport), soft_needs_confirmation. No agents run. Re-check on volume build.
+
+- 2026-12-03 15:22 ET close: HRB (1.3x vs 2.0x chase), CRWV, TTEK, SHEL, BA, GOOG, META volume WATCH; recheck next session
+
+## EOD - eod_summary 2026-12-03
+- Movers (end of day): gainers/losers all sub-$10B micro/warrant/unprofitable names (CCTG, INV, FGL, QXL; JEM, RETO, IONZ, TWG), none eligible.
+- Trades: 3 buys filled, each with OTO stop live: KR 36 @ 68.1829 (stop 64.80), DXCM 5 @ 73.2285 (stop 68.50), HRL 27 @ 19.0885 (stop 18.40). Stops ratcheted on CRWD (255.78), TEM (61.79), OKTA (225.93), PANW (440.25). 0 stops fired.
+- Blocked: MSTR soft_catalyst; AI/MRNA unprofitable; WATCH carry (volume): INCY, NVO, E, PINS, AMZN, KKR, HRB, CRWV, TTEK, SHEL, BA, GOOG, META, CRCL, CPRT, JKHY, HUBS, APP.
+- Portfolio: equity $34,808 (includes +$3,000 deposit; trading P&L about +$341, +1.1% vs last_equity $31,467), cash $4,784, 27 positions + CVR. Best: CRWD +13.8%, PANW +14.5%, OKTA +10.4%; worst: CBRL -5.3%, ADSK -4.0%, DXCM -15.9% on day (entered post-drop).
