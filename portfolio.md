@@ -1,12 +1,12 @@
 ---
 title: Portfolio
 ---
-# Portfolio Snapshot — 2026-12-03 16:30 ET (Thu, eod_summary)
+# Portfolio Snapshot — 2026-12-04 16:30 ET (Fri, eod_summary)
 
-**Equity:** $34,808.33 (vs $31,467.28 prior close; includes a $3,000 deposit, trading P&L about +$341, +1.1%)
-**Cash:** $4,784.30 (13.7%)
-**Long value:** $30,024.03
-**Positions:** 26 equity + CVR | **Trades today:** 3 buys (KR, DXCM, HRL) | **Stops fired:** none
+**Equity:** $34,723.66 (vs $34,807.35 prior close, -$84, -0.24%)
+**Cash:** $2,470.25 (7.1%)
+**Long value:** $32,253.41
+**Positions:** 28 equity + CVR | **Trades today:** 5 buys (VEEV, TPL, EW, AEE, TEVA) | **Stops fired:** TEM
 
 ## Current Positions
 

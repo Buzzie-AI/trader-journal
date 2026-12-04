@@ -1,3 +1,6 @@
+---
+title: Watchlist
+---
 # Watchlist — Last update 2026-12-01 16:20 ET (eod_summary)
 
 ## EOD summary — 2026-12-01
@@ -522,3 +525,12 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Trades: 3 buys filled, each with OTO stop live: KR 36 @ 68.1829 (stop 64.80), DXCM 5 @ 73.2285 (stop 68.50), HRL 27 @ 19.0885 (stop 18.40). Stops ratcheted on CRWD (255.78), TEM (61.79), OKTA (225.93), PANW (440.25). 0 stops fired.
 - Blocked: MSTR soft_catalyst; AI/MRNA unprofitable; WATCH carry (volume): INCY, NVO, E, PINS, AMZN, KKR, HRB, CRWV, TTEK, SHEL, BA, GOOG, META, CRCL, CPRT, JKHY, HUBS, APP.
 - Portfolio: equity $34,808 (includes +$3,000 deposit; trading P&L about +$341, +1.1% vs last_equity $31,467), cash $4,784, 27 positions + CVR. Best: CRWD +13.8%, PANW +14.5%, OKTA +10.4%; worst: CBRL -5.3%, ADSK -4.0%, DXCM -15.9% on day (entered post-drop).
+
+- 2026-12-04 morning: WATCH carry (volume): TEVA, FCN, AMZN. Bought VEEV, TPL, EW.
+- 2026-12-04 midday: bought TEVA (11 @ 40.30). WATCH carry: AMZN (0.78x), FCN (gate PASS but weak 'assessor appointment' catalyst, no budget left). EMBJ soft, 0.70x.
+
+## EOD - eod_summary 2026-12-04
+- Movers (end of day): gainers/losers all micro-cap/warrant noise (EVRL, POLA, EHGO; RETO, ZCMD, INV, NXAT), none eligible.
+- Trades: 5 buys filled, OTO stops live: VEEV 4 @ 270.68, TPL 6 @ 277.77 (stop 260), EW 13 @ 107.07 (stop 101.50), AEE 8 @ 114.29 (stop 111.40), TEVA 11 @ 40.30 (stop 37.60). Stop ratchets: REGN 969.62, HRL 19.43, SJM 130.50. Stop fired: TEM 9 @ 61.76 (stop 61.79, 14:37 ET).
+- Blocked/WATCH: AMZN (0.78x), FCN (weak catalyst, no budget), EMBJ soft; dip-scan: AI/semis/software rout soft sector_rotation (ORCL BLOCK soft_catalyst; NVDA/AVGO/ARM/AMD pre-gate WATCH volume). Autopilot close: budget $501 left, 50% cap $250 < min_order $300.
+- Portfolio: equity $34,724 vs last_equity $34,807 (-$84, -0.24%), cash $2,470, 28 positions + CVR. Best: CBRL +3.8%, KR +3.9%, HRL +3.7%; worst: ADI -4.6%, HPE -4.1%, NOK -4.4%, SPCX -4.9%.
