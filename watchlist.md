@@ -1,6 +1,3 @@
----
-title: Watchlist
----
 # Watchlist — Last update 2026-12-01 16:20 ET (eod_summary)
 
 ## EOD summary — 2026-12-01
@@ -534,3 +531,15 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Trades: 5 buys filled, OTO stops live: VEEV 4 @ 270.68, TPL 6 @ 277.77 (stop 260), EW 13 @ 107.07 (stop 101.50), AEE 8 @ 114.29 (stop 111.40), TEVA 11 @ 40.30 (stop 37.60). Stop ratchets: REGN 969.62, HRL 19.43, SJM 130.50. Stop fired: TEM 9 @ 61.76 (stop 61.79, 14:37 ET).
 - Blocked/WATCH: AMZN (0.78x), FCN (weak catalyst, no budget), EMBJ soft; dip-scan: AI/semis/software rout soft sector_rotation (ORCL BLOCK soft_catalyst; NVDA/AVGO/ARM/AMD pre-gate WATCH volume). Autopilot close: budget $501 left, 50% cap $250 < min_order $300.
 - Portfolio: equity $34,724 vs last_equity $34,807 (-$84, -0.24%), cash $2,470, 28 positions + CVR. Best: CBRL +3.8%, KR +3.9%, HRL +3.7%; worst: ADI -4.6%, HPE -4.1%, NOK -4.4%, SPCX -4.9%.
+
+## Watch — autopilot_morning 2026-12-07
+- RTX 62 pipeline WATCH (confirm award size or vol >= 1.0x holding above 206). WM 0.69x, HAL 0.62x, BDX 0.76x volume-gated: re-gate at midday.
+
+## Watch — autopilot_midday 2026-12-07 12:50 ET
+- Cash $2,005.58 at the $2,000 reserve blocks any buy. Pre-gate WATCH (volume): MKL $2.5B buyback 0.82x, GSK breakthrough designation 0.72x. GEV 150 MW contract immaterial. Carry: RTX, WM, HAL, BDX.
+
+## EOD - eod_summary 2026-12-07
+- Movers (end of day): gainers/losers all micro-cap/warrant noise (AGXI, FVNNU, JLHL; SXTC, JYD, EPRX), none eligible. Market-wide tech/AI selloff (NVDA -6.4%, TSLA -10.7%).
+- Trades: 4 buys filled, OTO stops live: LLY 1 @ 1417.95 (stop 1335), BE 3 @ 196.84 (stop 184.56), TDS 55 @ 35.75 (stop 33.90), OKLO 28 @ 18.63 (stop 17.40). Stop fired: HRL 27 @ 19.77 (stop 19.78, 15:09 ET).
+- Blocked/WATCH: RTX (pipeline WATCH), WM 0.69x, HAL 0.62x, BDX 0.76x, MKL 0.82x, GSK 0.72x volume-gated; midday+close: cash at $2,000 reserve / budget cap < $300 min_order blocks any buy.
+- Portfolio: equity $34,326 vs last_equity $34,741 (-$415, -1.19%), cash $2,539, 27 positions + CVR. Best: DXCM +5.1%, VEEV +2.3%, DIS +2.2%; worst: BE -9.5% (gap, entered post-drop), OKLO -6.3%, TEVA -3.2%, PANW -2.6%, LOW -2.6%. No stop within range of triggering (nearest TEVA 37.60 vs 39.07 = -3.8%).
