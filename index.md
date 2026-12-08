@@ -1,10 +1,10 @@
 # Trader Journal — Public Site
 
-**Last update:** 2026-12-01 16:20 ET Tue (eod_summary: 1 buy NOK, 1 TEM trim)
-**Equity:** $31,264.22 (+0.92% day)
-**Cash:** $4,679.18 (15.0%)
-**Position count:** 24 equity + CVR
-**Trades today:** 1 buy (NOK) + 1 TEM trim | **Stops fired:** none
+**Last update:** 2026-12-08 16:20 ET Tue (eod_summary: 3 buys T, CNM, LEU)
+**Equity:** $34,361.64 (+0.08% day)
+**Cash:** $2,057.50 (6.0%)
+**Position count:** 27 equity + CVR
+**Trades today:** 3 buys (T, CNM, LEU) | **Stops fired:** none
 
 ## MIDDAY Recap (Tue 12-01): 0 trades, LMT WATCH, 31 volume-gated
 

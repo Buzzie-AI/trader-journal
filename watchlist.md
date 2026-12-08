@@ -1,4 +1,18 @@
-# Watchlist — Last update 2026-12-01 16:20 ET (eod_summary)
+---
+title: Watchlist
+---
+# Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
+
+## EOD summary — 2026-12-08
+
+- **Account:** equity $34,361.64 vs $34,333.49 last close (**+0.08%**, +$28). Cash $2,057.50 (at the $2,000 reserve). Circuit breaker clear.
+- **Trades executed (3 buys):** T 24 @ 22.265 (`bbb9a681`, stop 21.00), CNM 24 @ 39.5565 (`7dfc9985`, stop 36.80), LEU 6 @ 74.477 (`f1142e10`, stop 69.50). All OTO, all filled, stops live.
+- **Blocked:** ASO (cash_floor). AON PASS; SYF, AMTM WATCH. Autopilot close: 0 pipelined ($57 deployable < $300 min order).
+- **Stops fired:** none. Stop ratchets today: REGN 995.43, DXCM 73.23, PANW 452.28, VEEV 270.68.
+- **Movers in book:** PANW +3.3%, CNM +3.6%, LEU +3.2%, OKLO +3.2%, REGN +2.4%. Down: TPL -1.9%, CBRL -2.1%, KR -1.2%, LOW -1.3%.
+- **Market movers at the close:** all micro-cap / warrant / rights names, none in the $10B+ universe.
+- **Carry-over:** cash pinned at reserve; next entries need a sale or deposit.
+
 
 ## EOD summary — 2026-12-01
 
@@ -543,3 +557,8 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Trades: 4 buys filled, OTO stops live: LLY 1 @ 1417.95 (stop 1335), BE 3 @ 196.84 (stop 184.56), TDS 55 @ 35.75 (stop 33.90), OKLO 28 @ 18.63 (stop 17.40). Stop fired: HRL 27 @ 19.77 (stop 19.78, 15:09 ET).
 - Blocked/WATCH: RTX (pipeline WATCH), WM 0.69x, HAL 0.62x, BDX 0.76x, MKL 0.82x, GSK 0.72x volume-gated; midday+close: cash at $2,000 reserve / budget cap < $300 min_order blocks any buy.
 - Portfolio: equity $34,326 vs last_equity $34,741 (-$415, -1.19%), cash $2,539, 27 positions + CVR. Best: DXCM +5.1%, VEEV +2.3%, DIS +2.2%; worst: BE -9.5% (gap, entered post-drop), OKLO -6.3%, TEVA -3.2%, PANW -2.6%, LOW -2.6%. No stop within range of triggering (nearest TEVA 37.60 vs 39.07 = -3.8%).
+
+## Midday 2026-12-08 watchlist
+- SYF (acquisition_announced, vol 0.6x), AMTM (major_contract, vol 0.76x): pre-gate WATCH; re-gate next slot.
+
+- ASO: Diana BUY 16 @ 60.38, blocked cash_floor (cash ~$2,058 vs $2,000 reserve). WATCH next slot.
