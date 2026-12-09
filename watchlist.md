@@ -562,3 +562,9 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - SYF (acquisition_announced, vol 0.6x), AMTM (major_contract, vol 0.76x): pre-gate WATCH; re-gate next slot.
 
 - ASO: Diana BUY 16 @ 60.38, blocked cash_floor (cash ~$2,058 vs $2,000 reserve). WATCH next slot.
+
+## EOD - eod_summary 2026-12-09
+- Movers (end of day): gainers/losers all micro-cap/warrant noise (FAMI, XHG, DTSS; IVA, CURR, YAAS), none eligible.
+- Trades: 4 buys filled, OTO stops live: FNV 3 @ 268 (stop 252), LDOS 6 @ 143.52 (stop 134), YOU 17 @ 55.27 (stop 51.43), DRS 14 @ 36.50 (stop 34.10). Sells (whole-position limit exits): JNJ 3 @ 265.61, SJM 6 @ 131.21, PRVA 60 @ 26.05. Stop fired: LEU 6 @ 76.86 (ratcheted stop 76.97, 12:42 ET). NOTE: KR, CBRL, PANW (held at 12-08 close) are absent from today's positions with no matching sell orders found in the API; reconcile next run.
+- Blocked/WATCH: CASY BUY blocked on cash reserve; TFII, BBVA pipeline PASS; AVAV pre-gate DROP (chase); REGN winner-add 1 share $1,062 > $500 cap; dip-scan: NET ~70 BLOCK soft_catalyst (outage rumor denied), software selloff sector_rotation, ADBE/RIVN soft-BLOCK.
+- Portfolio: equity $34,201 vs last_equity $34,370 (-$169, -0.49%), cash $7,303, 25 positions + CVR. Best: YOU +3.6%, LOW +2.3%, OKLO +3.2%, FNV +2.0%; worst: T -2.7%, TEVA -2.3%, ADSK -1.2%. Nearest stop: TEVA 38.43 (stop 37.60, -2.2%).

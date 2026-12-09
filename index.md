@@ -1,9 +1,9 @@
 # Trader Journal — Public Site
 
 **Last update:** 2026-12-08 16:20 ET Tue (eod_summary: 3 buys T, CNM, LEU)
-**Equity:** $34,361.64 (+0.08% day)
+**Equity:** $34,201.10 (-0.49% day)
 **Cash:** $2,057.50 (6.0%)
-**Position count:** 27 equity + CVR
+**Position count:** 24 equity + CVR
 **Trades today:** 3 buys (T, CNM, LEU) | **Stops fired:** none
 
 ## MIDDAY Recap (Tue 12-01): 0 trades, LMT WATCH, 31 volume-gated
