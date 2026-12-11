@@ -1,5 +1,5 @@
 ---
-title: Watchlist
+title: "Watchlist"
 ---
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
@@ -568,3 +568,10 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Trades: 4 buys filled, OTO stops live: FNV 3 @ 268 (stop 252), LDOS 6 @ 143.52 (stop 134), YOU 17 @ 55.27 (stop 51.43), DRS 14 @ 36.50 (stop 34.10). Sells (whole-position limit exits): JNJ 3 @ 265.61, SJM 6 @ 131.21, PRVA 60 @ 26.05. Stop fired: LEU 6 @ 76.86 (ratcheted stop 76.97, 12:42 ET). NOTE: KR, CBRL, PANW (held at 12-08 close) are absent from today's positions with no matching sell orders found in the API; reconcile next run.
 - Blocked/WATCH: CASY BUY blocked on cash reserve; TFII, BBVA pipeline PASS; AVAV pre-gate DROP (chase); REGN winner-add 1 share $1,062 > $500 cap; dip-scan: NET ~70 BLOCK soft_catalyst (outage rumor denied), software selloff sector_rotation, ADBE/RIVN soft-BLOCK.
 - Portfolio: equity $34,201 vs last_equity $34,370 (-$169, -0.49%), cash $7,303, 25 positions + CVR. Best: YOU +3.6%, LOW +2.3%, OKLO +3.2%, FNV +2.0%; worst: T -2.7%, TEVA -2.3%, ADSK -1.2%. Nearest stop: TEVA 38.43 (stop 37.60, -2.2%).
+
+## EOD - eod_summary 2026-12-11
+- Movers (end of day): gainers/losers all micro-cap/warrant/rights noise (CABO, GNLN, ZSQR; LITZ, NIVF, LVWR), none eligible.
+- Trades: 1 buy filled, OTO stop live: UBS 23 @ 42.78 (stop 39.80, order 4488b7fc / stop aba6b077). Stop fired: YOU 17 @ 51.23 (stop 51.43, 09:31 ET; entered 55.27 on 12-09).
+- Blocked: MU (chase +3.51%, vol 1.27x < 2.0x), ISRG (price_ran), SNPS, WES (price_ran, one-sided IEX ask). Pipelines today: 20 (5 BUY, 3 WATCH, 11 PASS/DROP). Autopilot close: 0 trades; winner-add REGN 1 sh ~$1,043 > $500 cap.
+- Portfolio (Alpaca API): equity $33,494 vs last_equity $33,630 (-$136, -0.40%), cash $21,873, 12 positions + CVR 737CVR019, all with open stops. Best: DRS +3.3%, DXCM +2.1%, CNM +1.7%; worst: LDOS -1.2%, ABBV -0.7%, DIS -0.5%. Nearest stop: LDOS 141.58 vs 134 (-5.4%).
+- DISCREPANCY: API shows 12 positions / $21.9k cash; the 12-09 EOD log recorded 25 positions / $7.3k cash and the 12-11 close run only lists 12 with stops. Positions missing since 12-09 (e.g. KR, CBRL, PANW, TEVA, FNV, OKLO, BE) have no matching sell orders in the API; reconcile manually.
