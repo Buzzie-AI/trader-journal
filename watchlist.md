@@ -575,3 +575,10 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Blocked: MU (chase +3.51%, vol 1.27x < 2.0x), ISRG (price_ran), SNPS, WES (price_ran, one-sided IEX ask). Pipelines today: 20 (5 BUY, 3 WATCH, 11 PASS/DROP). Autopilot close: 0 trades; winner-add REGN 1 sh ~$1,043 > $500 cap.
 - Portfolio (Alpaca API): equity $33,494 vs last_equity $33,630 (-$136, -0.40%), cash $21,873, 12 positions + CVR 737CVR019, all with open stops. Best: DRS +3.3%, DXCM +2.1%, CNM +1.7%; worst: LDOS -1.2%, ABBV -0.7%, DIS -0.5%. Nearest stop: LDOS 141.58 vs 134 (-5.4%).
 - DISCREPANCY: API shows 12 positions / $21.9k cash; the 12-09 EOD log recorded 25 positions / $7.3k cash and the 12-11 close run only lists 12 with stops. Positions missing since 12-09 (e.g. KR, CBRL, PANW, TEVA, FNV, OKLO, BE) have no matching sell orders in the API; reconcile manually.
+- 2026-12-14 10:20 ET dip-scan: BMY -8.3% (milvexian Ph3 stroke failure), score 72, gate PASS 11.5x vol, Diana WATCH (Atlas 25% 5d win, no stabilisation). Recheck midday. Also: CMG -7%, HIMS -6.5% (Barclays PT cut), BA -5.4% not scored >=60 pipeline this run.
+
+## EOD - eod_summary 2026-12-14
+- Movers (end of day): gainers/losers all micro-cap/warrant/rights noise (ESYN, RPGL, GNLN; POLA, CABA, BSML), none eligible.
+- Trades: 4 buys filled, OTO stops live: PR 50 @ 19.6065 (stop 18.60), RKLB 17 @ 56.6725 (stop 52.60), RCL 3 @ 324.26 (stop 302.50), DLR 6 @ 164.505 (stop 155.50). Sell: EW 13 @ 107.0166 (whole-position limit exit). Stops fired: none.
+- Blocked/WATCH: BMY (-8.3%, score 72, gate PASS, Diana WATCH: no stabilisation), META WATCH (vol 1.15x < 1.5x, soft outage + PT cut), HIMS soft_catalyst BLOCK. Autopilot close: 0 trades; REGN winner-add > $500 cap. 22 pipelines logged today.
+- Portfolio (Alpaca positions): 15 positions + CVR 737CVR019, all with open stops; day P&L on positions about -$104 (about -0.3%). Best: BBIO +1.8%, RKLB +1.7%, CNM +1.4%; worst: RCL -4.2%, UBS -1.8%, PR -1.3%. Nearest stop: PR 19.06 vs 18.60 (-2.4%).
