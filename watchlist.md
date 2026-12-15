@@ -582,3 +582,11 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Trades: 4 buys filled, OTO stops live: PR 50 @ 19.6065 (stop 18.60), RKLB 17 @ 56.6725 (stop 52.60), RCL 3 @ 324.26 (stop 302.50), DLR 6 @ 164.505 (stop 155.50). Sell: EW 13 @ 107.0166 (whole-position limit exit). Stops fired: none.
 - Blocked/WATCH: BMY (-8.3%, score 72, gate PASS, Diana WATCH: no stabilisation), META WATCH (vol 1.15x < 1.5x, soft outage + PT cut), HIMS soft_catalyst BLOCK. Autopilot close: 0 trades; REGN winner-add > $500 cap. 22 pipelines logged today.
 - Portfolio (Alpaca positions): 15 positions + CVR 737CVR019, all with open stops; day P&L on positions about -$104 (about -0.3%). Best: BBIO +1.8%, RKLB +1.7%, CNM +1.4%; worst: RCL -4.2%, UBS -1.8%, PR -1.3%. Nearest stop: PR 19.06 vs 18.60 (-2.4%).
+- 2026-12-15 12:14 ET stock_dip_scan pre-gate WATCH: ZTS -3.9% (EU competition charge report, soft legal_regulatory, vol 1.33x < 1.5x). Re-check next slot.
+- 2026-12-15 close: UNH WATCH (judge dismisses Medicare-fraud suit, hard legal_regulatory, score 61, pre-gate volume 0.51x < 1.0x). Re-gate next slot. Pipeline: journal/pipeline/2026-12-15-1522-UNH/
+
+## EOD - eod_summary 2026-12-15
+- Movers (end of day): micro-cap/warrant/SPAC noise (BZAI, FIV, NWGL, MCA; COOT, FOFO, CSTE), none eligible.
+- Trades: 4 buys filled, OTO stops live: NET 3 @ 327.67 (stop 305), BTI 17 @ 57.7199 (stop 55), SLB 23 @ 42.2165 (stop 39.80), MRK 7 @ 135.3489 (stop 128). Stops fired: PR 50 sold @ 18.60 (stop, entry 19.6065, about -$50).
+- Blocked/WATCH: ZTS (soft, vol 1.33x < 1.5x), UNH (hard, pre-gate vol 0.51x < 1.0x). Re-gate next slot.
+- Portfolio: 18 positions + CVR 737CVR019, all with open stops. Equity $33,205 (day -$175, -0.52%), cash $16,413. Best: NET +10.4%, DLR +2.4%; worst: CNM -3.8%, LDOS -3.7%, RCL -2.1%. REGN +37% unrealized. Nearest stops: LDOS/CNM/RCL not rechecked here.
