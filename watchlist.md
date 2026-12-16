@@ -4,6 +4,15 @@ title: "Watchlist"
 
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
+## Watch — autopilot_midday 2026-12-16 12:50 ET (next slot candidates)
+
+- Re-gated morning WATCHes, still volume-gated (B0 12:49 ET): **MU** 90 (hard, chase +5.7%, 0.95x < 2.0x; now also the Apple $8.5B US memory deal; 1 share ~$786 exceeds the ~$447 budget left today) | **MRVL** (hard guidance, chase +3.9%, 0.74x < 2.0x).
+- New soft alerts, pre-gate WATCH on volume: **GILD** 73 (Canada pCPA funding for Hepcludex, 1.32x < 1.5x) | **LMT** 70 (Leidos PrSM sensor test, not an LMT contract; LMT -2.6%, 1.27x) | **ERIC** 66 (Verizon/Navy Federal platform win, no value, 1.28x).
+- Pipeline PASS: HSBC (routine buyback report; BoCom write-down is the actual driver) `journal/pipeline/2026-12-16-1249-HSBC/`, CLBT (acquirer of a $60M tuck-in, no edge) `journal/pipeline/2026-12-16-1249-CLBT/`.
+
+## New position — router_pipeline 2026-12-16 11:02 ET
+- J (Jacobs) BUY 6 @ 142.60, stop 134.85, target 152.00 — Orlando airport expansion contract (major_contract, hard). Pipeline: journal/pipeline/2026-12-16-1059-J/
+
 ## EOD summary — 2026-12-08
 
 - **Account:** equity $34,361.64 vs $34,333.49 last close (**+0.08%**, +$28). Cash $2,057.50 (at the $2,000 reserve). Circuit breaker clear.
@@ -593,3 +602,7 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Portfolio: 18 positions + CVR 737CVR019, all with open stops. Equity $33,205 (day -$175, -0.52%), cash $16,413. Best: NET +10.4%, DLR +2.4%; worst: CNM -3.8%, LDOS -3.7%, RCL -2.1%. REGN +37% unrealized. Nearest stops: LDOS/CNM/RCL not rechecked here.
 - 2026-12-16 10:10 ET autopilot_morning pre-gate WATCH (re-gate next slot): MU (Apple $8.5B partnership, chase +6.9%, vol 1.13x < 2.0x), MRVL (FY28 outlook raise, chase +4.6%, vol 1.0x < 2.0x), BABA (AliExpress EU DSA approval, vol 0.46x < 1.0x), RARE (FDA approval GENGLYCOS, vol 0.32x < 1.0x). Pipelines: journal/pipeline/2026-12-16-1010-<T>/
 - 2026-12-16 10:15 ET autopilot_morning: BUY UNH 2 @ 336.70 (stop 318) and STM 22 @ 43.125 (stop 40.80). PASS: PFE (move is guidance repricing, not Talzenna), KRYS (pre-announced small-n readout, sold the news), APG (2026 outlook reaffirmed at consensus, not raised).
+- 2026-12-16 10:56 ET router_pipeline: LLY Diana BUY 1 @ 1333.65 (stop 1268, target 1430; EU Foundayo approval, release retracted+reissued) BLOCKED size_below_min: 1 share > $1,000 max_order_usd. Pipeline: journal/pipeline/2026-12-16-1053-LLY/
+
+- [2026-12-16 11:13 ET] CRM dip -4.1% (KeyBanc downgrade), dip score 67: PASS, no event-study edge and soft catalyst unconfirmed. journal/pipeline/2026-12-16-1112-CRM/
+- [2026-12-16 12:13 ET] NOW dip -3.5% (KeyBanc PT $80->$70, Underweight kept), dip score 74: pre-gate WATCH, vol 1.17x < 1.5x (soft). journal/pipeline/2026-12-16-1212-NOW/
