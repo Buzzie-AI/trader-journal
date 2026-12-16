@@ -1,7 +1,3 @@
----
-title: "Watchlist"
----
-
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
 ## Watch — autopilot_midday 2026-12-16 12:50 ET (next slot candidates)
@@ -613,3 +609,10 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - [2026-12-16 14:13 ET] LVS dip WATCH (stock_dip_scan): -5.3% on multi-firm Macau downgrade/PT cuts, score 71, gate PASS borderline 1.43x; Diana WATCH (event risk: December Macau GGR ~Jan 1), reclaim $36.50. Pipeline journal/pipeline/2026-12-16-1412-LVS/
 
 - 2026-12-16 15:22 ET autopilot_close pre-gate WATCH (soft catalysts, volume under 1.5x; re-gate next slot): GOOG (Gemini cybersecurity model, 0.81x), CVX (Kilby power plant permits, 1.05x), TSLA (CA driverless test permit application, 0.72x), ADM (MHI CCS supply, 1.27x), GLNG ($960M FLNG Hilli refinancing, 1.0x), CSCO (dividend increase, 1.25x). Pipelines: journal/pipeline/2026-12-16-1522-<T>/
+
+## EOD - eod_summary 2026-12-16
+- Movers (end of day): gainers/losers all micro-cap/warrant noise (AMODW, BZAIW, AMOD; FOFO, TRIB), none eligible.
+- Dips detected: CRM (PASS), NOW, COIN, LVS (WATCH); LVS/CMG/COIN below soft volume requirement. Up-moves mostly soft-catalyst sector chases.
+- Trades: 6 buys filled, OTO stops live: UNH 2 @ 336.70 (stop 318, 938b6c87), STM 22 @ 43.125 (stop 40.80, b7ce3e79), BCRX 130 @ 7.3868 (stop 7.05, 455d8a9a), ETN 3 @ 307.366 (stop 296, bf877b1e), QBTS 86 @ 8.6665 (stop 8.11, 801b3dec), J 6 @ 142.5965 (stop 134.85, 5d3ce250). Stops fired: BCRX 130 @ 7.05 (13:09 ET, about -$44). NET stop raised 305 -> 327.67.
+- Blocked: LLY BUY size_below_min (1 share $1,333.65 > $1,000 max_order_usd). 51 pipelines logged: 7 BUY (6 filled, 1 blocked), rest PASS/WATCH.
+- Portfolio: equity $33,118.57 vs last_equity $33,209.33 (-$91, -0.27%), cash $15,987, 19 positions + CVR 737CVR019, all with open stops. Best: REGN +38.7% unrealized, NET +6.8%; worst: RCL -5.6%, CNM -5.5%. Nearest stops: RCL 306.17 vs 302.50 (1.2%), CNM 37.39 vs 36.80 (1.6%).
