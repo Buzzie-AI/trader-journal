@@ -1,6 +1,7 @@
 ---
 title: "Watchlist"
 ---
+
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
 ## EOD summary — 2026-12-08
@@ -590,3 +591,5 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Trades: 4 buys filled, OTO stops live: NET 3 @ 327.67 (stop 305), BTI 17 @ 57.7199 (stop 55), SLB 23 @ 42.2165 (stop 39.80), MRK 7 @ 135.3489 (stop 128). Stops fired: PR 50 sold @ 18.60 (stop, entry 19.6065, about -$50).
 - Blocked/WATCH: ZTS (soft, vol 1.33x < 1.5x), UNH (hard, pre-gate vol 0.51x < 1.0x). Re-gate next slot.
 - Portfolio: 18 positions + CVR 737CVR019, all with open stops. Equity $33,205 (day -$175, -0.52%), cash $16,413. Best: NET +10.4%, DLR +2.4%; worst: CNM -3.8%, LDOS -3.7%, RCL -2.1%. REGN +37% unrealized. Nearest stops: LDOS/CNM/RCL not rechecked here.
+- 2026-12-16 10:10 ET autopilot_morning pre-gate WATCH (re-gate next slot): MU (Apple $8.5B partnership, chase +6.9%, vol 1.13x < 2.0x), MRVL (FY28 outlook raise, chase +4.6%, vol 1.0x < 2.0x), BABA (AliExpress EU DSA approval, vol 0.46x < 1.0x), RARE (FDA approval GENGLYCOS, vol 0.32x < 1.0x). Pipelines: journal/pipeline/2026-12-16-1010-<T>/
+- 2026-12-16 10:15 ET autopilot_morning: BUY UNH 2 @ 336.70 (stop 318) and STM 22 @ 43.125 (stop 40.80). PASS: PFE (move is guidance repricing, not Talzenna), KRYS (pre-announced small-n readout, sold the news), APG (2026 outlook reaffirmed at consensus, not raised).
