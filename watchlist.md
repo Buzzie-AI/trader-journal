@@ -606,3 +606,10 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 
 - [2026-12-16 11:13 ET] CRM dip -4.1% (KeyBanc downgrade), dip score 67: PASS, no event-study edge and soft catalyst unconfirmed. journal/pipeline/2026-12-16-1112-CRM/
 - [2026-12-16 12:13 ET] NOW dip -3.5% (KeyBanc PT $80->$70, Underweight kept), dip score 74: pre-gate WATCH, vol 1.17x < 1.5x (soft). journal/pipeline/2026-12-16-1212-NOW/
+
+- [2026-12-16 13:13 ET] COIN dip -5.75% (bitcoin slide, 52-week low), dip score 76: pre-gate WATCH, volume 1.03x < 1.5x (soft). journal/pipeline/2026-12-16-1313-COIN/
+- [2026-12-16 13:13 ET] Also below the gate: LVS -5.8% (Citi PT cut, score 71, vol 1.17x), CMG -3.2% (grill backlash, score 64, vol 0.97x).
+
+- [2026-12-16 14:13 ET] LVS dip WATCH (stock_dip_scan): -5.3% on multi-firm Macau downgrade/PT cuts, score 71, gate PASS borderline 1.43x; Diana WATCH (event risk: December Macau GGR ~Jan 1), reclaim $36.50. Pipeline journal/pipeline/2026-12-16-1412-LVS/
+
+- 2026-12-16 15:22 ET autopilot_close pre-gate WATCH (soft catalysts, volume under 1.5x; re-gate next slot): GOOG (Gemini cybersecurity model, 0.81x), CVX (Kilby power plant permits, 1.05x), TSLA (CA driverless test permit application, 0.72x), ADM (MHI CCS supply, 1.27x), GLNG ($960M FLNG Hilli refinancing, 1.0x), CSCO (dividend increase, 1.25x). Pipelines: journal/pipeline/2026-12-16-1522-<T>/
