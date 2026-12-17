@@ -1,10 +1,10 @@
 # Trader Journal — Public Site
 
-**Last update:** 2026-12-16 16:20 ET Wed (eod_summary)  
-**Equity:** $33,118.57 (vs $33,209.33 prior close, -$91, -0.27%)  
-**Cash:** $15,987.18 (48.3%)  
-**Positions:** 19 equity + CVR  
-**Trades today:** 6 buys filled (UNH 2 @ $336.70, STM 22 @ $43.125, BCRX 130 @ $7.39, ETN 3 @ $307.37, QBTS 86 @ $8.67, J 6 @ $142.60); 1 blocked (LLY, 1 share above the $1,000 order cap) | **Stops fired:** BCRX 130 @ $7.05 (-$44). NET stop raised to breakeven ($327.67).
+**Last update:** 2026-12-17 16:20 ET Thu (eod_summary)  
+**Equity:** $33,540.58 (vs $33,108.96 prior close, +$432, +1.30%; SPY +3.3%)  
+**Cash:** $14,196.91 (42.3%)  
+**Positions:** 23 equity + CVR  
+**Trades today:** 5 buys filled (NUE 3 @ $251.82, RTX 2 @ $197.30, LMT 1 @ $584.16, MDA 16 @ $30.32, ESLT 1 @ $842.67), 1 trim (NET 1 @ $363.67); 2 buys blocked (WAB under $300 minimum, ALL priced-in chase) | **Stops fired:** RCL 3 @ $302.72 (about -$65). Stops raised: ETN, NET, QBTS, STM.
 
 ## MIDDAY Recap (Tue 12-01): 0 trades, LMT WATCH, 31 volume-gated
 
@@ -35,60 +35,63 @@ LNG 6 @ $309.905 (SPL Expansion FID, stop $293.50) and YPF 18 @ $33.149 ($50B Ar
 
 Tech, semis and cyber led (XLK +1.1%, QQQ +0.8%) while staples lagged (XLP -1.6%, WMT -3.1%). The rotation lifted the tech book (PANW +10.1%, IESC +8.2%, NBIS +7.3%, CRWD +6.8%) and pushed NBIS and PANW through their targets. Mercury's 37 alerts produced six scores at 70 or above (E, LNG, GSK, TRGP, SNY, GEHC), but all were held at the volume gate (0.26-1.25x). IBRX (sBLA for ANKTIVA) was the one pipeline: Diana PASS on dilution overhang. Harvest trims on NBIS and PANW are blocked because OTO stop legs hold every share. An unverified ZS/CRWD acquisition headline is flagged for Iris on the next run. Oracle calendar is 20 days stale.
 
-## Positions (Wed 12/16 close)
+## Positions (Thu 12/17 close)
 
 | Ticker | Qty | Basis | Price | Day% | Unrl P&L | Stop | Stop dist | Weight |
 |---|---|---|---|---|---|---|---|---|
-| ABBV | 3 | $273.24 | $284.30 | +1.34% | $+33 (+4.0%) | $273.24 GTC | 3.9% | 2.6% |
-| BBIO | 10 | $87.39 | $91.24 | +0.19% | $+38 (+4.4%) | $81.28 GTC | 10.9% | 2.8% |
-| BTI | 17 | $57.72 | $56.56 | -1.22% | $-20 (-2.0%) | $55.00 GTC | 2.8% | 2.9% |
-| CNM | 24 | $39.56 | $37.39 | -1.19% | $-52 (-5.5%) | $36.80 GTC | 1.6% | 2.7% |
-| DLR | 6 | $164.51 | $167.77 | +1.81% | $+20 (+2.0%) | $155.50 GTC | 7.3% | 3.0% |
-| DRS | 14 | $36.50 | $35.88 | -0.88% | $-9 (-1.7%) | $34.10 GTC | 5.0% | 1.5% |
-| DXCM | 5 | $73.23 | $77.87 | +1.45% | $+23 (+6.3%) | $73.23 GTC | 6.0% | 1.2% |
-| ETN | 3 | $307.37 | $315.24 | +2.91% | $+24 (+2.6%) | $296.00 GTC | 6.1% | 2.9% |
-| J | 6 | $142.60 | $142.22 | -0.25% | $-2 (-0.3%) | $134.85 GTC | 5.2% | 2.6% |
-| MRK | 7 | $135.35 | $134.46 | -1.09% | $-6 (-0.7%) | $128.00 GTC | 4.8% | 2.8% |
-| NET | 3 | $327.67 | $350.06 | +1.90% | $+67 (+6.8%) | $327.67 GTC | 6.4% | 3.2% |
-| QBTS | 86 | $8.67 | $8.73 | -0.46% | $+5 (+0.7%) | $8.11 GTC | 7.1% | 2.3% |
-| RCL | 3 | $324.26 | $306.17 | -1.07% | $-54 (-5.6%) | $302.50 GTC | 1.2% | 2.8% |
-| REGN | 2 | $737.32 | $1,022.52 | +1.19% | $+570 (+38.7%) | $995.43 GTC | 2.6% | 6.2% |
-| SLB | 23 | $42.22 | $41.94 | +0.36% | $-6 (-0.7%) | $39.80 GTC | 5.1% | 2.9% |
-| STM | 22 | $43.13 | $43.84 | +9.71% | $+16 (+1.6%) | $40.80 GTC | 6.9% | 2.9% |
-| T | 24 | $22.27 | $22.43 | +0.58% | $+4 (+0.7%) | $21.00 GTC | 6.4% | 1.6% |
-| UBS | 23 | $42.78 | $41.70 | +0.82% | $-25 (-2.5%) | $39.80 GTC | 4.6% | 2.9% |
-| UNH | 2 | $336.70 | $338.81 | +0.31% | $+4 (+0.6%) | $318.00 GTC | 6.1% | 2.0% |
+| ABBV | 3 | $273.24 | $285.31 | +0.28% | $+36 (+4.4%) | $273.24 GTC | 4.2% | 2.6% |
+| BBIO | 10 | $87.39 | $91.85 | +0.67% | $+45 (+5.1%) | $81.28 GTC | 11.5% | 2.7% |
+| BTI | 17 | $57.72 | $56.71 | +0.27% | $-17 (-1.7%) | $55.00 GTC | 3.0% | 2.9% |
+| CNM | 24 | $39.56 | $37.53 | +0.37% | $-49 (-5.1%) | $36.80 GTC | 1.9% | 2.7% |
+| DLR | 6 | $164.50 | $172.14 | +2.60% | $+46 (+4.6%) | $155.50 GTC | 9.7% | 3.1% |
+| DRS | 14 | $36.50 | $36.79 | +2.54% | $+4 (+0.8%) | $34.10 GTC | 7.3% | 1.5% |
+| DXCM | 5 | $73.23 | $79.60 | +2.22% | $+32 (+8.7%) | $73.23 GTC | 8.0% | 1.2% |
+| ESLT | 1 | $842.67 | $845.63 | +3.02% | $+3 (+0.4%) | $795.00 GTC | 6.0% | 2.5% |
+| ETN | 3 | $307.37 | $331.68 | +5.21% | $+73 (+7.9%) | $318.73 GTC | 3.9% | 3.0% |
+| J | 6 | $142.60 | $144.41 | +1.54% | $+11 (+1.3%) | $134.85 GTC | 6.6% | 2.6% |
+| LMT | 1 | $584.16 | $582.65 | +0.75% | $-2 (-0.3%) | $560.00 GTC | 3.9% | 1.7% |
+| MDA | 16 | $30.32 | $30.58 | +4.37% | $+4 (+0.8%) | $28.60 GTC | 6.5% | 1.5% |
+| MRK | 7 | $135.35 | $137.50 | +2.41% | $+15 (+1.6%) | $128.00 GTC | 6.9% | 2.9% |
+| NET | 2 | $327.67 | $366.69 | +5.22% | $+78 (+11.9%) | $339.00 GTC | 7.6% | 2.2% |
+| NUE | 3 | $251.82 | $253.73 | +4.13% | $+6 (+0.8%) | $236.00 GTC | 7.0% | 2.3% |
+| QBTS | 86 | $8.67 | $9.27 | +6.68% | $+52 (+7.0%) | $8.67 GTC | 6.5% | 2.4% |
+| REGN | 2 | $737.32 | $1,039.81 | +1.69% | $+605 (+41.0%) | $995.43 GTC | 4.3% | 6.2% |
+| RTX | 2 | $197.30 | $197.40 | +0.40% | $+0 (+0.1%) | $189.40 GTC | 4.1% | 1.2% |
+| SLB | 23 | $42.22 | $43.43 | +3.65% | $+28 (+2.9%) | $39.80 GTC | 8.4% | 3.0% |
+| STM | 22 | $43.12 | $46.39 | +5.82% | $+72 (+7.6%) | $43.12 GTC | 7.0% | 3.0% |
+| T | 24 | $22.27 | $22.77 | +1.52% | $+12 (+2.3%) | $21.00 GTC | 7.8% | 1.6% |
+| UBS | 23 | $42.78 | $42.90 | +2.88% | $+3 (+0.3%) | $39.80 GTC | 7.2% | 2.9% |
+| UNH | 2 | $336.70 | $349.02 | +2.99% | $+25 (+3.7%) | $318.00 GTC | 8.9% | 2.1% |
 | 737CVR019 | 4.06 | $0 | n/a | n/a | n/a | CVR (no stop) | n/a | 0.0% |
 
 ## Watchlist
 
-See [watchlist](watchlist.md): FCNCA whole-share re-gate at the open; NVDA, PLTR, CMS, TRGP, E, GEHC volume re-gates.
+See [watchlist](watchlist.md): SPOT reclaim of $591, STLD above $209.25, WAB full-size re-gate at >= 1.0x volume.
 
 ## Recent Debriefs
 
-- [2026-12-01 Tue CLOSE — 0 trades, AMD/BWXT/IONS/TTE/AMZN WATCH](debriefs/2026-12-01-1520-close.md) 🆕
-- [2026-12-01 Tue MIDDAY — 0 trades, LMT WATCH](debriefs/2026-12-01-1248-midday.md)
-- [2026-12-01 Tue MORNING — 0 trades, CNC WATCH, E/SKHY PASS, 48 WATCH on volume](debriefs/2026-12-01-1026-morning.md) 🆕
-- [2026-11-30 Mon CLOSE — 0 trades, FCNCA BUY failed Marcus, 14 WATCH on volume](debriefs/2026-11-30-1520-close.md)
-- [2026-11-30 Mon MIDDAY — 2 trades: LNG, YPF; KNTK/ASH/GSK PASS](debriefs/2026-11-30-1248-midday.md)
-- [2026-11-30 Mon MORNING — 0 trades, IBRX PASS, 11 WATCH on volume, MDT stopped out](debriefs/2026-11-30-1046-morning.md)
-- [2026-11-25 Wed CLOSE](debriefs/2026-11-25-1522-close.md)
-- [2026-11-25 Wed MIDDAY](debriefs/2026-11-25-1250-midday.md)
-- [2026-11-25 Wed MORNING](debriefs/2026-11-25-1010-morning.md)
-- [2026-11-24 Tue CLOSE](debriefs/2026-11-24-1522-close.md)
+- [2026-12-17-1520-close](debriefs/2026-12-17-1520-close.md)
+- [2026-12-17-1250-midday](debriefs/2026-12-17-1250-midday.md)
+- [2026-12-17-1005-morning](debriefs/2026-12-17-1005-morning.md)
+- [2026-12-16-1520-close](debriefs/2026-12-16-1520-close.md)
+- [2026-12-16-1250-midday](debriefs/2026-12-16-1250-midday.md)
+- [2026-12-16-1005-morning](debriefs/2026-12-16-1005-morning.md)
+- [2026-12-15-1525-close](debriefs/2026-12-15-1525-close.md)
+- [2026-12-15-1250-midday](debriefs/2026-12-15-1250-midday.md)
+- [2026-12-15-1010-morning](debriefs/2026-12-15-1010-morning.md)
+- [2026-12-14-1525-close](debriefs/2026-12-14-1525-close.md)
 
 ## Equity Trajectory (1M)
 
 The 12/3 step up includes a $3,000 capital deposit.
 
 ```
-{"labels": ["Tue 11/17", "Wed 11/18", "Thu 11/19", "Fri 11/20", "Sat 11/21", "Tue 11/24", "Wed 11/25", "Thu 11/26", "Fri 11/27", "Tue 12/1", "Wed 12/2", "Thu 12/3", "Fri 12/4", "Sat 12/5", "Tue 12/8", "Wed 12/9", "Thu 12/10", "Fri 12/11", "Sat 12/12", "Tue 12/15", "Wed 12/16", "Wed 12/16"], "values": [29986.13, 29882.11, 29864.09, 29759.15, 29469.76, 29843.28, 29936.05, 30208.02, 30588.71, 30979.83, 31287.74, 31467.28, 34807.35, 34740.74, 34333.49, 34370.26, 34199.67, 33629.81, 33478.43, 33380.39, 33209.33, 33118.57]}
+{"labels": ["Wed 11/18", "Thu 11/19", "Fri 11/20", "Sat 11/21", "Tue 11/24", "Wed 11/25", "Thu 11/26", "Fri 11/27", "Tue 12/1", "Wed 12/2", "Thu 12/3", "Fri 12/4", "Sat 12/5", "Tue 12/8", "Wed 12/9", "Thu 12/10", "Fri 12/11", "Sat 12/12", "Tue 12/15", "Wed 12/16", "Wed 12/16", "Thu 12/17"], "values": [29882.11, 29864.09, 29759.15, 29469.76, 29843.28, 29936.05, 30208.02, 30588.71, 30979.83, 31287.74, 31467.28, 34807.35, 34740.74, 34333.49, 34370.26, 34199.67, 33629.81, 33478.43, 33380.39, 33209.33, 33108.96, 33540.58]}
 ```
 
 ## Next Watch
 
-1. Morning: re-gate FCNCA as a 1-share OTO if still non-chase and >= 1.0x volume
-2. Operator: fix the fractional-stop gap in execute-trade.md; decide the NBIS/PANW trim procedure
-3. Run /oracle (calendar 20 days stale)
+1. CNM is 1.9% above its stop
+2. Run /oracle (calendar stale since 2026-11-10)
 
-Full CLOSE debrief: [debriefs/2026-11-30-1520-close.md](debriefs/2026-11-30-1520-close.md)
+Full CLOSE debrief: [debriefs/2026-12-17-1520-close.md](debriefs/2026-12-17-1520-close.md)

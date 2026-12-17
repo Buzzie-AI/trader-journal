@@ -1,5 +1,6 @@
 ---
 title: "Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)"
+date: watchlist.
 ---
 
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
@@ -646,3 +647,13 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 
 - 2026-12-17 15:24 ET autopilot_close pre-gate WATCH (re-gate next slot): ALL ($5B buyback, now a +3.4% chase, 1.74x < 2.0x), COF (debanking probe cleared, +3.6% chase, 1.26x < 2.0x), HOOD (trust bank application, +10.5% chase, 1.21x < 2.0x), KR ($2B capex, soft, 1.02x < 1.5x), PSO ($35M Series B stake, soft, 0.97x < 1.5x). Pipelines: journal/pipeline/2026-12-17-1524-<T>/
 - 2026-12-17 15:2x ET autopilot_close pipeline PASS: TVTX (Swiss approval is partner CSL Vifor's; royalty immaterial; lagging SPY), ARMK (undisclosed bolt-on; move = beta). AZO ($1.5B buyback, pre-gate PASS half size) unexecutable: 1 share $2,958 > $1,000 max_order_usd. KMX (+15% on beat) DROP chase_priced_in.
+
+- **SPOT** 2026-12-17 16:14 ET: WATCH -5.0% @ 582.00, score ~70, Wolfe downgrade (12-15) not a fresh catalyst; look again on reclaim of $591 `journal/pipeline/2026-12-17-1612-SPOT/`
+
+## EOD - eod_summary 2026-12-17
+- Broad rally: SPY +3.3% (719.07), QQQ +4.5% (667.54). Movers list is all micro-cap/warrant noise (SMJF, BIII.U, XHG, UNX), none eligible.
+- Dips detected: SPOT -5.0% (582.00, WATCH; reclaim $591), STLD -3.2% at 11:12 (WATCH; above $209.25). Up-moves mostly soft-catalyst or beta chases.
+- Trades: 5 buys filled, OTO stops live: NUE 3 @ 251.8174 (stop 236, 3cebc9ee), RTX 2 @ 197.30 (stop 189.40, a4b1bd84), LMT 1 @ 584.16 (stop 560, d5cd569e), MDA 16 @ 30.3236 (stop 28.60, 15b08c3b), ESLT 1 @ 842.6699 (stop 795, ec5b2123). NET harvest trim 1 @ 363.6727 (5e1e4e93), filled. Stops fired: RCL 3 @ 302.72 (stop 302.50, 9b3fc3ae, about -$65). Stops raised: ETN 318.73, NET 339, QBTS 8.67, STM 43.12.
+- Blocked: WAB BUY size_below_min (low-volume half size, $280.60 < $300); ALL BUY chase_priced_in (+3.04%); AZO unexecutable (1 share $2,958 > $1,000 max_order_usd). 44 pipelines: 7 BUY (5 filled, 2 blocked), 25 PASS, 12 WATCH.
+- Portfolio: equity $33,540.58 vs last_equity $33,108.96 (+$431.62, +1.30%), cash $14,196.91 (42%), 23 positions + CVR 737CVR019, all 23 with open stops. Best: REGN +41.0% unrealized, NET +11.9%; worst: CNM -5.1%, BTI -1.7%. Nearest stops: CNM 37.53 vs 36.80 (1.9%), BTI 56.71 vs 55 (3.0%).
+- Note: catalyst calendar is stale (generated 2026-11-10); run /oracle.
