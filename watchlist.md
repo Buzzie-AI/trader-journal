@@ -1,5 +1,13 @@
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
+## Watch — autopilot_morning 2026-12-17 10:05 ET (next slot candidates)
+
+- New positions: **NUE** 3 @ 251.82 (stop 236.00, target 272.00) `journal/pipeline/2026-12-17-1009-NUE/` | **RTX** 2 @ 197.30 (stop 189.40, target 209.50) `journal/pipeline/2026-12-17-1009-RTX/` | **LMT** 1 @ 584.16 (stop 560.00, target 618.00) `journal/pipeline/2026-12-17-1009-LMT/`.
+- Harvest: NET trimmed 1 @ 363.67 at the $360 thesis target; 2 shares left, stop 339.00. RCL stopped out 09:35 ET, 3 @ 302.72 (entry 324.26).
+- Pipeline PASS: CTAS (in-line raise, weak post-earnings base rate) `journal/pipeline/2026-12-17-1008-CTAS/`, NVS (R:R 0.87, no edge) `journal/pipeline/2026-12-17-1008-NVS/`.
+- Scored >= 70 but not pipelined (5-ticker cap): **ALL** 78 ($5B buyback, ~7.7% of cap, hard, pre-gate PASS 1.35x) | **XOM** 77 (Papua LNG FID, pre-gate PASS half size) | **MSI** 74 ($200M counter-drone contract, PASS half size) | **ESLT** 73 (German missile budget approval, PASS 1.52x) | **WAB** 72 ($370M Grupo Mexico locomotives, PASS half size). These are the next slot's first candidates.
+- Pre-gate WATCH: **SAN** 77 (soft, ECB Danish-compromise approval, 0.84x < 1.5x). Pre-gate DROP: FDS 71 (chase +3.3%, reaction 1.09 priced in). GIS 72 soft earnings, needs a second source.
+
 ## Watch — autopilot_midday 2026-12-16 12:50 ET (next slot candidates)
 
 - Re-gated morning WATCHes, still volume-gated (B0 12:49 ET): **MU** 90 (hard, chase +5.7%, 0.95x < 2.0x; now also the Apple $8.5B US memory deal; 1 share ~$786 exceeds the ~$447 budget left today) | **MRVL** (hard guidance, chase +3.9%, 0.74x < 2.0x).
