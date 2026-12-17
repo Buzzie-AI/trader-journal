@@ -1,4 +1,15 @@
+---
+title: "Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)"
+---
+
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
+
+## Watch — autopilot_midday 2026-12-17 12:50 ET (next slot candidates)
+
+- New position: **ESLT** 1 @ 842.67 (stop 795.00, target 920.00; $4.9B German missile award) `journal/pipeline/2026-12-17-1253-ESLT/`.
+- **ALL** Diana BUY 3 @ 252.40 (stop 241.50, target 270.00; $5B buyback) BLOCKED at order time: chase_priced_in (+3.04%, reaction 1.01). Re-gate at close if the day move is back under +3% `journal/pipeline/2026-12-17-1253-ALL/`.
+- Pipeline PASS: XOM (move is beta, FID pre-announced 12-15) `journal/pipeline/2026-12-17-1253-XOM/`, MICC (bolt-on from 12-16; drop is takeover-premium unwind) `journal/pipeline/2026-12-17-1253-MICC/`.
+- Pre-gate WATCH (soft, volume < 1.5x): **SAN** 77 (0.85x), **UPS** 76 (Boeing 777F order = capex, 1.05x), **ONC** 70 (TEVIMBRA Ontario funding, 0.6x).
 
 ## Watch — autopilot_morning 2026-12-17 10:05 ET (next slot candidates)
 
@@ -624,3 +635,11 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Trades: 6 buys filled, OTO stops live: UNH 2 @ 336.70 (stop 318, 938b6c87), STM 22 @ 43.125 (stop 40.80, b7ce3e79), BCRX 130 @ 7.3868 (stop 7.05, 455d8a9a), ETN 3 @ 307.366 (stop 296, bf877b1e), QBTS 86 @ 8.6665 (stop 8.11, 801b3dec), J 6 @ 142.5965 (stop 134.85, 5d3ce250). Stops fired: BCRX 130 @ 7.05 (13:09 ET, about -$44). NET stop raised 305 -> 327.67.
 - Blocked: LLY BUY size_below_min (1 share $1,333.65 > $1,000 max_order_usd). 51 pipelines logged: 7 BUY (6 filled, 1 blocked), rest PASS/WATCH.
 - Portfolio: equity $33,118.57 vs last_equity $33,209.33 (-$91, -0.27%), cash $15,987, 19 positions + CVR 737CVR019, all with open stops. Best: REGN +38.7% unrealized, NET +6.8%; worst: RCL -5.6%, CNM -5.5%. Nearest stops: RCL 306.17 vs 302.50 (1.2%), CNM 37.39 vs 36.80 (1.6%).
+
+## Watch — stock_dip_scan 2026-12-17 10:24 ET
+- **SPOT** -2.9% @ 594.88, score ~62, no catalyst for the drop, volume 1.71x < 3.0x (pre-gate WATCH) `journal/pipeline/2026-12-17-1024-SPOT/`
+
+- [2026-12-17 10:37 ET] router_pipeline: WAB Diana BUY 3 @ 281.00 (stop 268.50, target 300; $370M GMXT locomotive deal, hard major_contract) BLOCKED size_below_min: order-time gate 0.79x low_volume_half_size -> 1 share ($280.60) < $300 min. Re-gate at >= 1.0x volume for full size. Pipeline: journal/pipeline/2026-12-17-1035-WAB/
+
+## Watch — stock_dip_scan 2026-12-17 11:12 ET
+- **STLD** -3.2% @ 202.48, score ~62, Q4 EPS guide $5.51-$5.55 vs ~$5.98 consensus (one source); Diana WATCH, look again above $209.25 `journal/pipeline/2026-12-17-1112-STLD/`
