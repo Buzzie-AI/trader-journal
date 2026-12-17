@@ -643,3 +643,6 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 
 ## Watch — stock_dip_scan 2026-12-17 11:12 ET
 - **STLD** -3.2% @ 202.48, score ~62, Q4 EPS guide $5.51-$5.55 vs ~$5.98 consensus (one source); Diana WATCH, look again above $209.25 `journal/pipeline/2026-12-17-1112-STLD/`
+
+- 2026-12-17 15:24 ET autopilot_close pre-gate WATCH (re-gate next slot): ALL ($5B buyback, now a +3.4% chase, 1.74x < 2.0x), COF (debanking probe cleared, +3.6% chase, 1.26x < 2.0x), HOOD (trust bank application, +10.5% chase, 1.21x < 2.0x), KR ($2B capex, soft, 1.02x < 1.5x), PSO ($35M Series B stake, soft, 0.97x < 1.5x). Pipelines: journal/pipeline/2026-12-17-1524-<T>/
+- 2026-12-17 15:2x ET autopilot_close pipeline PASS: TVTX (Swiss approval is partner CSL Vifor's; royalty immaterial; lagging SPY), ARMK (undisclosed bolt-on; move = beta). AZO ($1.5B buyback, pre-gate PASS half size) unexecutable: 1 share $2,958 > $1,000 max_order_usd. KMX (+15% on beat) DROP chase_priced_in.
