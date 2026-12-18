@@ -1,6 +1,6 @@
 ---
-title: "Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)"
-date: watchlist.
+title: "Watchlist — Last update 2026-12-18 16:20 ET (eod_summary)"
+date: 2026-12-18
 ---
 
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
@@ -665,3 +665,9 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 
 - 2026-12-18 12:56 ET autopilot_midday: BUY executed COF 2 @ 171.57 (OTO stop 164.50, debanking probe closed, hard, 1.33x). NVO PASS (watch re-entry not met: 38.44 broke at 10:30, 39.79 never retaken, -4.7% vs SPY; drop from watch). Pre-gate WATCH: GOOG (Reddit data deal, class none, 1.1x < 3.0x), ONDS (chase +6.9%, 1.15x < 2.0x). Re-gate PASS but unexecutable on the remaining ~$490 budget room (1 share or half size < $300 min): WAB 0.93x, ALL 1.21x, HOOD 0.80x half size: carry to Monday when the budget resets. Pipelines: journal/pipeline/2026-12-18-1250-<T>/
 - 2026-12-18 15:25 ET autopilot_close: BUY executed PFS 16 @ 19.0865 (OTO stop 18.40, new 5M-share buyback, hard, 1.71x). Pre-gate WATCH: HSBC (routine buyback continuation, soft, 0.94x < 1.5x), LTC ($1B SHOP acquisitions milestone, soft, 0.83x < 1.5x). DROP: CCL (earnings beat, +7.5% chase, reaction 1.49 > 1.0 priced in). TPL (draft water permit, soft, 69) unexecutable: 1 share $272 < $300 min, 2 shares > $318 allowed. Budget now $5,669 of $6,000 spent: WAB/ALL/HOOD carry to Monday. Pipelines: journal/pipeline/2026-12-18-1522-<T>/
+
+## EOD - eod_summary 2026-12-18
+- Movers list is micro-cap/warrant noise (JUNS, BDRX, HCAI, FFTT), none eligible. Dips: NKE ~40 (earnings miss), TWLO/TEAM no catalyst, all < 60.
+- Trades: 8 buys filled with OTO stops (KKR, GM, STRL, ARWR, OTTR, NEXT, COF, PFS) + ETN harvest trim 1 @ 336.55. QBTS stop ratcheted 9.50 -> 9.78, T stop 22.27.
+- Blocked: CCL DROP chase_priced_in; TPL unexecutable size; WAB/ALL/HOOD gate PASS but under $300 min on remaining budget. 34 pipelines: 8 BUY, 17 PASS, 9 WATCH (MU, NVO(dropped), EMBJ, ONDS, GOOG, HSBC, LTC).
+- Portfolio: equity $33,841.16 vs last_equity $33,516.65 (+$324.51, +0.97%), cash $8,864.87, 29 stock positions + CVR 737CVR019, no stop fired. Best: REGN +39.8%, QBTS +19.8%, NET +14.8%; worst: CNM -5.8% (stop nearest). Stale catalyst calendar: run /oracle.
