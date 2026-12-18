@@ -2,6 +2,7 @@
 title: "Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)"
 date: watchlist.
 ---
+
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
 ## Watch — autopilot_midday 2026-12-17 12:50 ET (next slot candidates)
@@ -660,3 +661,6 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - 2026-12-18 10:14 ET autopilot_morning WATCH: NVO (FDA Glemway approval, but the sell-the-news fade is still running, -4.1% on 2x volume, pricing below rivals; re-gate if it holds 38.44 or retakes 39.79, stop $36), EMBJ (36 E2 orders unverified, single source, no customer or value; re-run at half size with stop 18.45 once confirmed), ONDS ($500M Army contract, +3.9% chase at 1.69x < 2.0x; pre-gate WATCH). Pipelines: journal/pipeline/2026-12-18-1011-<T>/
 - 2026-12-18 10:14 ET autopilot_morning pipeline PASS: FN (recycled FQ1 headline, soft; +24% in 3 days), WOLF (Micron deal public before 12-17 open, +64% over 3 sessions). BUY executed: KKR 10 @ 91.43, stop 86.70.
 - Re-gate PASS at 10:10 for the midday slot (not pipelined this run, slots full): WAB (2.5x, +0.7%, was Diana BUY 12-17 blocked on size), ALL (3.07x, +2.2% now non-chase), COF (2.77x, +0.7%).
+- 2026-12-18 10:17 ET router_pipeline: LLY verdict PASS (FDA alert was Zepbound KwikPen device approval, not new indication; down 2% on Novo Glemway approval, 6th down day; 1 share > $1,000 max_order_usd). Pipeline: journal/pipeline/2026-12-18-1015-LLY/
+
+- 2026-12-18 12:56 ET autopilot_midday: BUY executed COF 2 @ 171.57 (OTO stop 164.50, debanking probe closed, hard, 1.33x). NVO PASS (watch re-entry not met: 38.44 broke at 10:30, 39.79 never retaken, -4.7% vs SPY; drop from watch). Pre-gate WATCH: GOOG (Reddit data deal, class none, 1.1x < 3.0x), ONDS (chase +6.9%, 1.15x < 2.0x). Re-gate PASS but unexecutable on the remaining ~$490 budget room (1 share or half size < $300 min): WAB 0.93x, ALL 1.21x, HOOD 0.80x half size: carry to Monday when the budget resets. Pipelines: journal/pipeline/2026-12-18-1250-<T>/
