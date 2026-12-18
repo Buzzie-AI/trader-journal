@@ -2,7 +2,6 @@
 title: "Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)"
 date: watchlist.
 ---
-
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
 ## Watch — autopilot_midday 2026-12-17 12:50 ET (next slot candidates)
@@ -657,3 +656,7 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Blocked: WAB BUY size_below_min (low-volume half size, $280.60 < $300); ALL BUY chase_priced_in (+3.04%); AZO unexecutable (1 share $2,958 > $1,000 max_order_usd). 44 pipelines: 7 BUY (5 filled, 2 blocked), 25 PASS, 12 WATCH.
 - Portfolio: equity $33,540.58 vs last_equity $33,108.96 (+$431.62, +1.30%), cash $14,196.91 (42%), 23 positions + CVR 737CVR019, all 23 with open stops. Best: REGN +41.0% unrealized, NET +11.9%; worst: CNM -5.1%, BTI -1.7%. Nearest stops: CNM 37.53 vs 36.80 (1.9%), BTI 56.71 vs 55 (3.0%).
 - Note: catalyst calendar is stale (generated 2026-11-10); run /oracle.
+
+- 2026-12-18 10:14 ET autopilot_morning WATCH: NVO (FDA Glemway approval, but the sell-the-news fade is still running, -4.1% on 2x volume, pricing below rivals; re-gate if it holds 38.44 or retakes 39.79, stop $36), EMBJ (36 E2 orders unverified, single source, no customer or value; re-run at half size with stop 18.45 once confirmed), ONDS ($500M Army contract, +3.9% chase at 1.69x < 2.0x; pre-gate WATCH). Pipelines: journal/pipeline/2026-12-18-1011-<T>/
+- 2026-12-18 10:14 ET autopilot_morning pipeline PASS: FN (recycled FQ1 headline, soft; +24% in 3 days), WOLF (Micron deal public before 12-17 open, +64% over 3 sessions). BUY executed: KKR 10 @ 91.43, stop 86.70.
+- Re-gate PASS at 10:10 for the midday slot (not pipelined this run, slots full): WAB (2.5x, +0.7%, was Diana BUY 12-17 blocked on size), ALL (3.07x, +2.2% now non-chase), COF (2.77x, +0.7%).
