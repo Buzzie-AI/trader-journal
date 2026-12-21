@@ -1,8 +1,3 @@
----
-title: "Watchlist — Last update 2026-12-18 16:20 ET (eod_summary)"
-date: 2026-12-18
----
-
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
 ## Watch — autopilot_midday 2026-12-17 12:50 ET (next slot candidates)
@@ -671,3 +666,5 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Trades: 8 buys filled with OTO stops (KKR, GM, STRL, ARWR, OTTR, NEXT, COF, PFS) + ETN harvest trim 1 @ 336.55. QBTS stop ratcheted 9.50 -> 9.78, T stop 22.27.
 - Blocked: CCL DROP chase_priced_in; TPL unexecutable size; WAB/ALL/HOOD gate PASS but under $300 min on remaining budget. 34 pipelines: 8 BUY, 17 PASS, 9 WATCH (MU, NVO(dropped), EMBJ, ONDS, GOOG, HSBC, LTC).
 - Portfolio: equity $33,841.16 vs last_equity $33,516.65 (+$324.51, +0.97%), cash $8,864.87, 29 stock positions + CVR 737CVR019, no stop fired. Best: REGN +39.8%, QBTS +19.8%, NET +14.8%; worst: CNM -5.8% (stop nearest). Stale catalyst calendar: run /oracle.
+
+- 2026-12-21 10:16 ET autopilot_morning: BUY executed VST 6 @ 147.785 (OTO stop 138.50; Amazon PPA + X-energy nuclear, hard chase 2.89x), DAL 12 @ 82.03 (OTO stop 77.90; Berkshire stake >10%, hard, 0.97x), CVX 2 @ 203.05 (OTO stop 190.00; Iraq preliminary oil deal, half size 0.69x). PASS: GE (Korean Air $36B order is the Aug 2025 order, stale), NVS (Khondaya approval public 12-15; ianalumab ITP Phase III miss today). Backup pre-gates (not pipelined, slots full): BA WATCH (soft FMS notice, 0.75x < 1.5x); PANW, BKR, BSX, DVN pre-gate PASS at half size: candidates for midday if still fresh. QBTS harvest trim 43 @ 10.48 at target. Day spend $2,277 of $6,000. Pipelines: journal/pipeline/2026-12-21-1009-<T>/
