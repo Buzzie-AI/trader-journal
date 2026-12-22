@@ -681,3 +681,7 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Blocked: MRX (volume 0.47x < 0.5x floor), NTRA (chase +3.89% at 0.52x < 2.0x). 52 pipeline records: 8 BUY (6 filled, 2 blocked), 25 PASS, 19 WATCH.
 - Portfolio: equity $34,103.38 vs last_equity $33,826.38 (+$277.00, +0.82%), cash $6,387.24 (18.7%), 36 stock positions + CVR 737CVR019, all 36 with open stops. Best: REGN +39.7%, NET +21.3%, QBTS +21.2%; worst: CNM -4.8%, ARWR -1.6%. Nearest stops: QBTS 10.50 vs 10.34 (1.5%), CNM 37.65 vs 36.80 (2.3%). No stop-loss level hit.
 - Note: catalyst calendar still dated 2026-11-10; run /oracle.
+
+- 2026-12-22 12:56 ET autopilot_midday: BUY executed MRVL 3 @ 158.53 (OTO stop 147.70), AMD 1 @ 467.12 (stop 435.50), LRCX 2 @ 176.61 (stop 164.60): half-size dip-buys on the House chip-export bill selloff, treat as one bet. GILD 3 @ 161.87 (stop 150.90): FDA approval of ZENDDMYA, hard chase, 1.86x.
+- **SNPS** 2026-12-22 12:56 ET: Diana BUY blocked at order time (price_ran: one-sided IEX ask 444.68 vs plan 424.20; last trade 421.79). Look again if a real ask is at or below $432.68; stop plan 395.00, target 468.00. Pipeline: journal/pipeline/2026-12-22-1250-SNPS/
+- 2026-12-22 12:50 ET pre-gate WATCH: RIG (Citi neutral, PT raise; soft, 0.61x < 1.5x), ING (Polish subsidiary's buyback tranche; soft, 0.82x < 1.5x).
