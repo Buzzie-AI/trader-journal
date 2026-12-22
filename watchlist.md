@@ -697,3 +697,9 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 
 ## Trade — stock_dip_scan 2026-12-22 14:15 ET
 - **SNPS** BUY executed 1 @ 425.40 (OTO stop 399, target 467): half-size dip-buy on the chip-export bill; replaces the unfilled 12:56 attempt. Fifth chip name held with MRVL, AMD, LRCX, STM. Confirm next earnings date (about Feb 24). Pipeline: journal/pipeline/2026-12-22-1413-SNPS/
+
+## Trade — router_pipeline 2026-12-22 15:05 ET
+- **SNY** BUY executed 9 @ 53.145 (OTO stop 49.90, target 58.05): FDA widens adult use of Cablivi, half size, thin edge (about 0.6% of group sales). Sixth large drug maker held. Check the next earnings date (usually late Jan to early Feb). Pipeline: journal/pipeline/2026-12-22-1503-SNY/
+
+## Trade — stock_dip_scan 2026-12-22 15:16 ET
+- **KLAC** BUY executed 3 @ 137.88 (OTO stop 128.50, target 152.20): half-size dip-buy on the chip-export bill. Sixth chip name held with MRVL, AMD, LRCX, SNPS, STM. Check the next earnings date (usually late January). Pipeline: journal/pipeline/2026-12-22-1513-KLAC/
