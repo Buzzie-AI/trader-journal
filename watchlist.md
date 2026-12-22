@@ -703,3 +703,10 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 
 ## Trade — stock_dip_scan 2026-12-22 15:16 ET
 - **KLAC** BUY executed 3 @ 137.88 (OTO stop 128.50, target 152.20): half-size dip-buy on the chip-export bill. Sixth chip name held with MRVL, AMD, LRCX, SNPS, STM. Check the next earnings date (usually late January). Pipeline: journal/pipeline/2026-12-22-1513-KLAC/
+
+## Watch — autopilot_close 2026-12-22 15:30 ET
+- BUY executed **NVDA** 3 @ 134.995 (OTO stop 125.75, target 148.90): half-size dip-buy on the chip-export bill, sixth chip buy today. Read the late 10-Q notice and the three recent 8-Ks. Pipeline: journal/pipeline/2026-12-22-1523-NVDA/
+- BUY executed **BLCO** 25 @ 19.5449 (OTO stop 18.25, target 21.58): FDA clearance for the ELIOS laser, half size, weak payoff. Read the Dec 17 8-K about an agreement. Pipeline: journal/pipeline/2026-12-22-1523-BLCO/
+- PASS: ARM and INTC (same export news already bought), CCI (Elliott story is from Nov 2023, drop the headline).
+- Next-slot candidates, gate PASS but no slot: TSM, AVGO, ON (chip dip), BRX (Slate Grocery REIT approval, 0.61x).
+- Pre-gate WATCH, soft and volume under 1.5x: ORCL, JPM, GS, BAC, DIS, GOOG, CHRW, OWL, UBER.
