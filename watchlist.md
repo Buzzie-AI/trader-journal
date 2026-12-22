@@ -710,3 +710,15 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - PASS: ARM and INTC (same export news already bought), CCI (Elliott story is from Nov 2023, drop the headline).
 - Next-slot candidates, gate PASS but no slot: TSM, AVGO, ON (chip dip), BRX (Slate Grocery REIT approval, 0.61x).
 - Pre-gate WATCH, soft and volume under 1.5x: ORCL, JPM, GS, BAC, DIS, GOOG, CHRW, OWL, UBER.
+
+## EOD - eod_summary 2026-12-22
+
+**Account:** equity $33,927.53 (day -$185.68, -0.54%), cash $4,161.40 (12.3%), 42 stock positions + CVR, all stops live.
+
+**Dips / jumps:** chip names sold off on the Congress export-restriction bill (SNPS -10.7%, MRVL -7.8%, AMD -5.9%, LRCX -5.8%, KLAC -5.7%, NVDA -4.5%); GILD +4.2%. Market-wide movers list was penny stocks and warrants only.
+
+**Trades:** 10 buys filled, $4,489 of $5,000 (MRVL, AMD, LRCX, GILD, TAK, SNPS, SNY, KLAC, NVDA, BLCO), all OTO with stops. Sells: BBIO 10 @ 88.32 (flat recycle), QBTS 43 @ 10.06 (stop, at the open). Blocked: SNPS first attempt and PBF, both price_ran. Pipeline records: 12 BUY / 13 WATCH / 9 PASS. The 10-trade runaway guard was reached.
+
+**Stops within 3%:** TECK 47.24 vs 46.90 (0.7%), CNM 37.33 vs 36.80 (1.4%), ARWR 43.68 vs 42.75 (2.1%), STM 45.31 vs 44.29 (2.3%), GM 89.19 vs 87.00 (2.5%), DRS 37.57 vs 36.50 (2.8%).
+
+**Carry-over:** TSM, AVGO, ON (chip dip), BRX passed the gate with no slot; re-gate next session. Morning autopilot did not run (90 overnight alerts unscored); catalyst calendar is stale. ABBV stop order expires 2027-01-05.
