@@ -685,3 +685,15 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - 2026-12-22 12:56 ET autopilot_midday: BUY executed MRVL 3 @ 158.53 (OTO stop 147.70), AMD 1 @ 467.12 (stop 435.50), LRCX 2 @ 176.61 (stop 164.60): half-size dip-buys on the House chip-export bill selloff, treat as one bet. GILD 3 @ 161.87 (stop 150.90): FDA approval of ZENDDMYA, hard chase, 1.86x.
 - **SNPS** 2026-12-22 12:56 ET: Diana BUY blocked at order time (price_ran: one-sided IEX ask 444.68 vs plan 424.20; last trade 421.79). Look again if a real ask is at or below $432.68; stop plan 395.00, target 468.00. Pipeline: journal/pipeline/2026-12-22-1250-SNPS/
 - 2026-12-22 12:50 ET pre-gate WATCH: RIG (Citi neutral, PT raise; soft, 0.61x < 1.5x), ING (Polish subsidiary's buyback tranche; soft, 0.82x < 1.5x).
+
+## Watch — stock_dip_scan 2026-12-22 13:17 ET
+- **CDNS** WATCH (dip score 83): -11.9% on the House chip-export bill, vol 1.98x, desk OPEN (max 75, stop 265) but dip-buy half size is 1 share ($284) < $300 minimum. Look again at or above $300. Pipeline: journal/pipeline/2026-12-22-1315-CDNS/
+
+## Trade — router_pipeline 2026-12-22 14:04 ET
+- **TAK** BUY executed 23 @ 21.595 (OTO stop 20.20, target 23.70): FDA approval of Entyvio for children, half size, thin edge. Check the next earnings date (usually late Jan to early Feb). Pipeline: journal/pipeline/2026-12-22-1403-TAK/
+
+## Watch — router_pipeline 2026-12-22 14:08 ET
+- **PBF** Diana BUY 8 blocked at order time (price_ran: IEX ask 69.41 vs plan 61.58; last trade 61.58). Look again if a real ask is at or below $62.81; stop plan 57.40, target 67.85. Thin edge: award is about 0.2% of market value. Pipeline: journal/pipeline/2026-12-22-1406-PBF/
+
+## Trade — stock_dip_scan 2026-12-22 14:15 ET
+- **SNPS** BUY executed 1 @ 425.40 (OTO stop 399, target 467): half-size dip-buy on the chip-export bill; replaces the unfilled 12:56 attempt. Fifth chip name held with MRVL, AMD, LRCX, STM. Confirm next earnings date (about Feb 24). Pipeline: journal/pipeline/2026-12-22-1413-SNPS/
