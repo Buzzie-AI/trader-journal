@@ -733,3 +733,26 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Pre-gate WATCH, volume too low: **BA** 0.48x (EVA $6.76B order), **APD** 0.60x (soft), **FDX** 0.35x, **PANW** 0.43x, CB, IDXX, WEN, BRX, VERA.
 - Gate PASS, no slot: CHDN (4.04x), MAS, FANG, ONDS.
 - PASS: SHEL (old news, 14 December).
+
+## New position — router_pipeline 2026-12-23 10:17 ET
+- BUY executed **ONDS** 105 @ 4.7168 (OTO stop 4.42, target 5.20): EUR 55M special mission aircraft contract, half size. Pipeline: journal/pipeline/2026-12-23-1016-ONDS/
+- **Q** 2026-12-23 10:24 ET: Diana BUY 4 blocked at order time (price_ran: IEX ask 115.50 vs plan 108.10; last trade 108.10). Look again if a real ask is at or below $110.26; stop plan 101.50, target 118.00. Pipeline: journal/pipeline/2026-12-23-1022-Q/
+- **JBIO** 2026-12-23 10:28 ET: Diana BUY 30 blocked at order time (price_ran: IEX ask 18.47 vs plan 16.13; last trade 16.13). Look again if a real ask is at or below $16.45; stop plan 15.01, target 17.81. Pipeline: journal/pipeline/2026-12-23-1026-JBIO/
+
+## New position — router_pipeline 2026-12-23 10:30 ET
+- BUY executed **NVTS** 72 @ 6.8974 (OTO stop 6.42, target 7.60): Wolfspeed patent suit stayed, half size. Pipeline: journal/pipeline/2026-12-23-1028-NVTS/
+- **BWXT** 2026-12-23 10:34 ET: Diana BUY 3 blocked at order time (price_ran: IEX ask 146.99 vs plan 139.62; last trade 139.62). Look again if a real ask is at or below $142.41; stop plan 130.40, target 153.45. Pipeline: journal/pipeline/2026-12-23-1032-BWXT/
+
+## New position — router_pipeline 2026-12-23 10:36 ET
+- BUY executed **TSLA** 1 @ 388.58 (OTO stop 363, target 427): German approval for EMAG assets, half size, weak catalyst. Review before the quarterly delivery update expected around Jan 2 (date inferred). Pipeline: journal/pipeline/2026-12-23-1034-TSLA/
+- **TM** 2026-12-23 10:39 ET: Diana BUY 2 at half size blocked by Marcus (cash floor: cash $2,106.70, reserve $2,000, no order placed). Plan was entry 222.64, stop 208, target 244.60; weak catalyst (10.0M vehicle plan for 2027). Look again only if cash frees up. Pipeline: journal/pipeline/2026-12-23-1037-TM/
+- **CE** 2026-12-23 10:41 ET: Diana BUY 11 at half size blocked by Marcus (cash floor: cash $2,106.70, reserve $2,000, no order placed). Plan was entry 43.75, stop 40.70, target 48.33; weak catalyst (fourth acetyl price round of 2026). Look again only if cash frees up. Pipeline: journal/pipeline/2026-12-23-1039-CE/
+- **MOH** 2026-12-23 11:12 ET (stock_dip_scan): +3.2% at 1.5x volume, no company news found, score 52 (below 60); no action.
+
+## Watch — autopilot_midday 2026-12-23 12:55 ET
+- BUY executed **BA** 3 @ 161.5649 (OTO stop 151.00, target 177.50): EVA 787-9 order, half size, thin edge. Pipeline: journal/pipeline/2026-12-23-1250-BA/
+- BUY executed **MAS** 6 @ 76.93 (OTO stop 72.30, target 84.05): portfolio realignment deals, half size, thin edge. Pipeline: journal/pipeline/2026-12-23-1251-MAS/
+- **NET** (held) reached +20.2%: winner-add candidate for the next day with cash and a free trade count.
+- **CHDN** gate PASS 2.38x, no slot (second time today).
+- Pre-gate WATCH, volume too low: PANW 0.46x, FDX 0.45x, IDXX 0.44x, NOK 0.45x.
+- PASS: CB and APP (old news), CMPS (share sale likely).
