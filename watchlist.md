@@ -1,3 +1,6 @@
+---
+title: "Watchlist"
+---
 # Watchlist — Last update 2026-12-08 16:20 ET (eod_summary)
 
 ## Watch — autopilot_midday 2026-12-17 12:50 ET (next slot candidates)
@@ -756,7 +759,6 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - **CHDN** gate PASS 2.38x, no slot (second time today).
 - Pre-gate WATCH, volume too low: PANW 0.46x, FDX 0.45x, IDXX 0.44x, NOK 0.45x.
 - PASS: CB and APP (old news), CMPS (share sale likely).
-- PASS: CB and APP (old news), CMPS (share sale likely).
 
 ## Watch — autopilot_close 2026-12-23 15:28 ET
 - **CHDN** Diana BUY 5 at half size blocked by Marcus (trades 10/10, cash floor; no order placed). Plan was entry 92.60, stop 86.70, target 101.50; thin payoff. Look again only if cash frees up. Pipeline: journal/pipeline/2026-12-23-1523-CHDN/
@@ -764,3 +766,15 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - Pre-gate WATCH, volume too low: SPCX 1.24x (chase, needs 2.0x), PANW 0.45x, GS 0.48x, UMBF 0.39x, ARXS 0.31x.
 - **NVDA** (held): auditor and controls headlines; no restatement or auditor change found. Operator to confirm the hold.
 - PASS: MRNA, NBIX, WEN (all old news).
+
+## EOD — 2026-12-23 16:20 ET (eod_summary)
+
+**Account:** equity $34,213.55 (day +$277.02, +0.82%), cash $2,057.63 (6.0%), 49 stock positions + CVR, all 49 stops live.
+
+**Dips / jumps:** no dip-scan candidate reached score 60 (MOH best at 52; CLF passed on; NIO, XPEV, LCID, TTD, UPST under the $10B floor). Market-wide movers list was penny stocks and warrants. Held: NVDA +4.2%, TECK +3.0%, CNM +2.9%.
+
+**Trades:** 8 buys filled, $3,812 (VTRS, VG, HLN, ONDS, NVTS, TSLA, BA, MAS), all OTO with stops. Trims: NEXT 80 @ 6.72, NUE 1 @ 273.32. Stop fired: ARWR 21 @ 42.72 (about -$63). Blocked: WYFI, GE, Q, JBIO, BWXT (price_ran); TM, CE, CHDN, NET add (cash floor / trade count). Pipeline records: 17 BUY / 8 WATCH / 17 PASS.
+
+**Stops within 3%:** DRS 37.36 vs 36.50 (2.3%), STM 45.37 vs 44.29 (2.4%).
+
+**Carry-over:** NVDA thesis condition needs an operator call (see close debrief). Catalyst calendar stale (generated 2026-11-10). Cash $58 above reserve, so no new buys until cash frees up. ABBV stop order expires 2027-01-05. 2026-12-24 closes 13:00 ET.
