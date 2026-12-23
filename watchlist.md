@@ -756,3 +756,11 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 - **CHDN** gate PASS 2.38x, no slot (second time today).
 - Pre-gate WATCH, volume too low: PANW 0.46x, FDX 0.45x, IDXX 0.44x, NOK 0.45x.
 - PASS: CB and APP (old news), CMPS (share sale likely).
+- PASS: CB and APP (old news), CMPS (share sale likely).
+
+## Watch — autopilot_close 2026-12-23 15:28 ET
+- **CHDN** Diana BUY 5 at half size blocked by Marcus (trades 10/10, cash floor; no order placed). Plan was entry 92.60, stop 86.70, target 101.50; thin payoff. Look again only if cash frees up. Pipeline: journal/pipeline/2026-12-23-1523-CHDN/
+- **NET** (held) winner-add of 1 share @ 394.49 blocked by Marcus (trades 10/10, cash floor; no order placed). Position stop stays 373.01. Pipeline: journal/pipeline/2026-12-23-1523-NET/
+- Pre-gate WATCH, volume too low: SPCX 1.24x (chase, needs 2.0x), PANW 0.45x, GS 0.48x, UMBF 0.39x, ARXS 0.31x.
+- **NVDA** (held): auditor and controls headlines; no restatement or auditor change found. Operator to confirm the hold.
+- PASS: MRNA, NBIX, WEN (all old news).
