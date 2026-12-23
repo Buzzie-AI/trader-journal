@@ -722,3 +722,14 @@ ACM: WATCH 2026-11-18 midday, re-enter pullback 78-79 (pipeline 2026-11-18-1248-
 **Stops within 3%:** TECK 47.24 vs 46.90 (0.7%), CNM 37.33 vs 36.80 (1.4%), ARWR 43.68 vs 42.75 (2.1%), STM 45.31 vs 44.29 (2.3%), GM 89.19 vs 87.00 (2.5%), DRS 37.57 vs 36.50 (2.8%).
 
 **Carry-over:** TSM, AVGO, ON (chip dip), BRX passed the gate with no slot; re-gate next session. Morning autopilot did not run (90 overnight alerts unscored); catalyst calendar is stale. ABBV stop order expires 2027-01-05.
+
+- **WYFI** 2026-12-23 10:07 ET: Diana BUY 56 blocked at order time (price_ran: IEX ask 9.13 vs plan 8.78; last trade 8.775). Look again if a real ask is at or below $8.95; stop plan 8.17, target 10.36. Pipeline: journal/pipeline/2026-12-23-1005-WYFI/
+
+## Watch — autopilot_morning 2026-12-23 10:13 ET
+- BUY executed **VTRS** 25 @ 19.79 (OTO stop 18.50, target 21.75): FDA approval of Kladglo, half size, weak payoff. Pipeline: journal/pipeline/2026-12-23-1009-VTRS/
+- BUY executed **VG** 43 @ 11.455 (OTO stop 10.70, target 12.63): 20-year PTT LNG contract, half size, overlaps NEXT. Pipeline: journal/pipeline/2026-12-23-1009-VG/
+- BUY executed **HLN** 53 @ 9.395 (OTO stop 8.79, target 10.32): 12-hour Advil approval, half size, thin edge. Pipeline: journal/pipeline/2026-12-23-1009-HLN/
+- **GE** Diana BUY 1 blocked at order time (price_ran: IEX ask 367.44 vs plan 351.55, last 351.58). Look again on a real ask at or below 358.58; stop 328.50, target 386.15. Pipeline: journal/pipeline/2026-12-23-1009-GE/
+- Pre-gate WATCH, volume too low: **BA** 0.48x (EVA $6.76B order), **APD** 0.60x (soft), **FDX** 0.35x, **PANW** 0.43x, CB, IDXX, WEN, BRX, VERA.
+- Gate PASS, no slot: CHDN (4.04x), MAS, FANG, ONDS.
+- PASS: SHEL (old news, 14 December).
